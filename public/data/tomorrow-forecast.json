@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T08:45:45.512578+00:00",
+  "generatedAt": "2026-12-01T16:18:25.095076+00:00",
   "model": {
     "id": "market-weather-shadow-frozen-v1",
     "version": "v2",
@@ -15,37 +15,17 @@
   "forecasts": [
     {
       "assetId": "BTCUSDT",
-      "asOfDate": "2026-11-29",
+      "asOfDate": "2026-11-30",
       "forecastPolicy": "UTC_DAILY_CLOSE",
-      "createdAt": "2026-11-30T08:45:27.879860+00:00",
-      "expectedTrueRangePercent": 4.084869,
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 4.249505,
       "interval50": [
-        3.039371,
-        5.578061
+        3.16187,
+        5.79959
       ],
       "interval80": [
-        2.243317,
-        7.140555
-      ],
-      "weatherPercentile252": 92.0635,
-      "weatherGrade": "storm",
-      "weatherLabel": "폭풍",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "EEM",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 2.726118,
-      "interval50": [
-        2.085852,
-        3.882725
-      ],
-      "interval80": [
-        1.517831,
-        5.087985
+        2.333731,
+        7.428347
       ],
       "weatherPercentile252": 94.0476,
       "weatherGrade": "storm",
@@ -54,20 +34,40 @@
       "settlement": null
     },
     {
-      "assetId": "EFA",
-      "asOfDate": "2026-11-27",
+      "assetId": "EEM",
+      "asOfDate": "2026-11-30",
       "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.493922,
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 2.440597,
       "interval50": [
-        1.113423,
-        2.01667
+        1.876345,
+        3.476067
       ],
       "interval80": [
-        0.862968,
-        2.628952
+        1.358861,
+        4.555093
       ],
-      "weatherPercentile252": 86.1111,
+      "weatherPercentile252": 86.9048,
+      "weatherGrade": "strong",
+      "weatherLabel": "강풍",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "EFA",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.479906,
+      "interval50": [
+        1.095014,
+        1.99775
+      ],
+      "interval80": [
+        0.852327,
+        2.604287
+      ],
+      "weatherPercentile252": 85.3175,
       "weatherGrade": "strong",
       "weatherLabel": "강풍",
       "status": "pending",
@@ -75,77 +75,17 @@
     },
     {
       "assetId": "ETHUSDT",
-      "asOfDate": "2026-11-29",
+      "asOfDate": "2026-11-30",
       "forecastPolicy": "UTC_DAILY_CLOSE",
-      "createdAt": "2026-11-30T08:45:27.879860+00:00",
-      "expectedTrueRangePercent": 4.692368,
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 4.560729,
       "interval50": [
-        3.481102,
-        6.370769
+        3.383445,
+        6.163643
       ],
       "interval80": [
-        2.54275,
-        8.435781
-      ],
-      "weatherPercentile252": 84.9206,
-      "weatherGrade": "strong",
-      "weatherLabel": "강풍",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "IWD",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.290907,
-      "interval50": [
-        1.007914,
-        1.719653
-      ],
-      "interval80": [
-        0.780653,
-        2.21583
-      ],
-      "weatherPercentile252": 92.0635,
-      "weatherGrade": "storm",
-      "weatherLabel": "폭풍",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "IWF",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 3.111777,
-      "interval50": [
-        2.412983,
-        4.142862
-      ],
-      "interval80": [
-        1.89814,
-        5.405269
-      ],
-      "weatherPercentile252": 97.619,
-      "weatherGrade": "storm",
-      "weatherLabel": "폭풍",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "IWM",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.825344,
-      "interval50": [
-        1.432545,
-        2.438423
-      ],
-      "interval80": [
-        1.147459,
-        3.042036
+        2.471416,
+        8.199126
       ],
       "weatherPercentile252": 83.7302,
       "weatherGrade": "strong",
@@ -154,60 +94,120 @@
       "settlement": null
     },
     {
-      "assetId": "IYR",
-      "asOfDate": "2026-11-27",
+      "assetId": "IWD",
+      "asOfDate": "2026-11-30",
       "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.110822,
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.355428,
       "interval50": [
-        0.899798,
-        1.50145
+        1.057971,
+        1.805604
       ],
       "interval80": [
-        0.757106,
-        1.912806
+        0.819672,
+        2.326588
       ],
-      "weatherPercentile252": 45.2381,
-      "weatherGrade": "normal",
-      "weatherLabel": "보통",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "MTUM",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 3.486222,
-      "interval50": [
-        2.787475,
-        5.122235
-      ],
-      "interval80": [
-        2.243079,
-        6.741289
-      ],
-      "weatherPercentile252": 92.8571,
+      "weatherPercentile252": 96.4286,
       "weatherGrade": "storm",
       "weatherLabel": "폭풍",
       "status": "pending",
       "settlement": null
     },
     {
-      "assetId": "NVDA",
-      "asOfDate": "2026-11-27",
+      "assetId": "IWF",
+      "asOfDate": "2026-11-30",
       "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 7.605997,
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 2.923252,
       "interval50": [
-        6.171767,
-        10.721991
+        2.266794,
+        3.89187
       ],
       "interval80": [
-        4.676948,
-        13.551703
+        1.788322,
+        5.077797
       ],
-      "weatherPercentile252": 97.619,
+      "weatherPercentile252": 96.8254,
+      "weatherGrade": "storm",
+      "weatherLabel": "폭풍",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "IWM",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.675761,
+      "interval50": [
+        1.310946,
+        2.2386
+      ],
+      "interval80": [
+        1.050956,
+        2.792748
+      ],
+      "weatherPercentile252": 75.7937,
+      "weatherGrade": "strong",
+      "weatherLabel": "강풍",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "IYR",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.392724,
+      "interval50": [
+        1.128147,
+        1.882487
+      ],
+      "interval80": [
+        0.949243,
+        2.398234
+      ],
+      "weatherPercentile252": 84.9206,
+      "weatherGrade": "strong",
+      "weatherLabel": "강풍",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "MTUM",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 3.082923,
+      "interval50": [
+        2.465009,
+        4.529676
+      ],
+      "interval80": [
+        1.983591,
+        5.961426
+      ],
+      "weatherPercentile252": 87.6984,
+      "weatherGrade": "strong",
+      "weatherLabel": "강풍",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "NVDA",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 7.189952,
+      "interval50": [
+        5.834172,
+        10.135505
+      ],
+      "interval80": [
+        4.42112,
+        12.810454
+      ],
+      "weatherPercentile252": 96.8254,
       "weatherGrade": "storm",
       "weatherLabel": "폭풍",
       "status": "pending",
@@ -215,19 +215,19 @@
     },
     {
       "assetId": "QQQ",
-      "asOfDate": "2026-11-27",
+      "asOfDate": "2026-11-30",
       "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 2.821178,
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 2.412835,
       "interval50": [
-        2.287425,
-        3.801338
+        1.956339,
+        3.251121
       ],
       "interval80": [
-        1.773992,
-        5.095431
+        1.516018,
+        4.357881
       ],
-      "weatherPercentile252": 97.619,
+      "weatherPercentile252": 94.8413,
       "weatherGrade": "storm",
       "weatherLabel": "폭풍",
       "status": "pending",
@@ -235,19 +235,19 @@
     },
     {
       "assetId": "SPY",
-      "asOfDate": "2026-11-27",
+      "asOfDate": "2026-11-30",
       "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.932602,
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.739684,
       "interval50": [
-        1.469375,
-        2.521773
+        1.322697,
+        2.270043
       ],
       "interval80": [
-        1.161939,
-        3.437626
+        1.044776,
+        3.094472
       ],
-      "weatherPercentile252": 97.2222,
+      "weatherPercentile252": 96.0317,
       "weatherGrade": "storm",
       "weatherLabel": "폭풍",
       "status": "pending",
@@ -255,217 +255,17 @@
     },
     {
       "assetId": "TSLA",
-      "asOfDate": "2026-11-27",
+      "asOfDate": "2026-11-30",
       "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 3.431281,
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 3.332523,
       "interval50": [
-        2.561992,
-        4.589066
+        2.506481,
+        4.456984
       ],
       "interval80": [
-        2.012337,
-        6.02991
-      ],
-      "weatherPercentile252": 52.7778,
-      "weatherGrade": "normal",
-      "weatherLabel": "보통",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "USMV",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.104014,
-      "interval50": [
-        0.866388,
-        1.434694
-      ],
-      "interval80": [
-        0.712908,
-        1.901809
-      ],
-      "weatherPercentile252": 94.0476,
-      "weatherGrade": "storm",
-      "weatherLabel": "폭풍",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "VOX",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.727328,
-      "interval50": [
-        1.331459,
-        2.321072
-      ],
-      "interval80": [
-        1.043765,
-        3.045854
-      ],
-      "weatherPercentile252": 82.9365,
-      "weatherGrade": "strong",
-      "weatherLabel": "강풍",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "XLB",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.636299,
-      "interval50": [
-        1.365519,
-        2.262794
-      ],
-      "interval80": [
-        1.065044,
-        2.972337
-      ],
-      "weatherPercentile252": 82.1429,
-      "weatherGrade": "strong",
-      "weatherLabel": "강풍",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "XLC",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.631464,
-      "interval50": [
-        1.275013,
-        2.149223
-      ],
-      "interval80": [
-        1.028838,
-        2.764848
-      ],
-      "weatherPercentile252": 84.127,
-      "weatherGrade": "strong",
-      "weatherLabel": "강풍",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "XLE",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.829166,
-      "interval50": [
-        1.506302,
-        2.653833
-      ],
-      "interval80": [
-        1.155063,
-        3.604444
-      ],
-      "weatherPercentile252": 64.2857,
-      "weatherGrade": "normal",
-      "weatherLabel": "보통",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "XLF",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.34534,
-      "interval50": [
-        1.074182,
-        1.798872
-      ],
-      "interval80": [
-        0.896805,
-        2.335552
-      ],
-      "weatherPercentile252": 71.0317,
-      "weatherGrade": "normal",
-      "weatherLabel": "보통",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "XLI",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.923701,
-      "interval50": [
-        1.556095,
-        2.638485
-      ],
-      "interval80": [
-        1.238328,
-        3.410027
-      ],
-      "weatherPercentile252": 92.8571,
-      "weatherGrade": "storm",
-      "weatherLabel": "폭풍",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "XLK",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 3.66475,
-      "interval50": [
-        2.963344,
-        5.130934
-      ],
-      "interval80": [
-        2.311699,
-        6.755824
-      ],
-      "weatherPercentile252": 95.6349,
-      "weatherGrade": "storm",
-      "weatherLabel": "폭풍",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "XLP",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.079152,
-      "interval50": [
-        0.875429,
-        1.526188
-      ],
-      "interval80": [
-        0.690979,
-        1.905758
-      ],
-      "weatherPercentile252": 32.1429,
-      "weatherGrade": "normal",
-      "weatherLabel": "보통",
-      "status": "pending",
-      "settlement": null
-    },
-    {
-      "assetId": "XLRE",
-      "asOfDate": "2026-11-27",
-      "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.134842,
-      "interval50": [
-        0.922302,
-        1.517189
-      ],
-      "interval80": [
-        0.747112,
-        1.969643
+        1.966725,
+        5.856358
       ],
       "weatherPercentile252": 44.4444,
       "weatherGrade": "normal",
@@ -474,20 +274,220 @@
       "settlement": null
     },
     {
-      "assetId": "XLU",
-      "asOfDate": "2026-11-27",
+      "assetId": "USMV",
+      "asOfDate": "2026-11-30",
       "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.156647,
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.17111,
       "interval50": [
-        0.919166,
-        1.50314
+        0.919042,
+        1.521888
       ],
       "interval80": [
-        0.751193,
-        1.950065
+        0.756235,
+        2.017392
       ],
-      "weatherPercentile252": 10.7143,
+      "weatherPercentile252": 96.4286,
+      "weatherGrade": "storm",
+      "weatherLabel": "폭풍",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "VOX",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.551473,
+      "interval50": [
+        1.199357,
+        2.084769
+      ],
+      "interval80": [
+        0.941209,
+        2.735769
+      ],
+      "weatherPercentile252": 70.2381,
+      "weatherGrade": "normal",
+      "weatherLabel": "보통",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "XLB",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.541881,
+      "interval50": [
+        1.284824,
+        2.132227
+      ],
+      "interval80": [
+        0.989578,
+        2.800829
+      ],
+      "weatherPercentile252": 72.2222,
+      "weatherGrade": "normal",
+      "weatherLabel": "보통",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "XLC",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.53633,
+      "interval50": [
+        1.203737,
+        2.025625
+      ],
+      "interval80": [
+        0.969159,
+        2.603623
+      ],
+      "weatherPercentile252": 77.381,
+      "weatherGrade": "strong",
+      "weatherLabel": "강풍",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "XLE",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.79527,
+      "interval50": [
+        1.478388,
+        2.604654
+      ],
+      "interval80": [
+        1.133659,
+        3.537651
+      ],
+      "weatherPercentile252": 62.6984,
+      "weatherGrade": "normal",
+      "weatherLabel": "보통",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "XLF",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.419564,
+      "interval50": [
+        1.131276,
+        1.898123
+      ],
+      "interval80": [
+        0.941937,
+        2.464408
+      ],
+      "weatherPercentile252": 76.9841,
+      "weatherGrade": "strong",
+      "weatherLabel": "강풍",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "XLI",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.662073,
+      "interval50": [
+        1.342375,
+        2.279644
+      ],
+      "interval80": [
+        1.052957,
+        2.946255
+      ],
+      "weatherPercentile252": 81.746,
+      "weatherGrade": "strong",
+      "weatherLabel": "강풍",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "XLK",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 3.288461,
+      "interval50": [
+        2.659074,
+        4.6041
+      ],
+      "interval80": [
+        2.056853,
+        6.062157
+      ],
+      "weatherPercentile252": 94.0476,
+      "weatherGrade": "storm",
+      "weatherLabel": "폭풍",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "XLP",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.360388,
+      "interval50": [
+        1.103571,
+        1.926499
+      ],
+      "interval80": [
+        0.871054,
+        2.452816
+      ],
+      "weatherPercentile252": 81.3492,
+      "weatherGrade": "strong",
+      "weatherLabel": "강풍",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "XLRE",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.391872,
+      "interval50": [
+        1.131194,
+        1.860817
+      ],
+      "interval80": [
+        0.916326,
+        2.415748
+      ],
+      "weatherPercentile252": 84.127,
+      "weatherGrade": "strong",
+      "weatherLabel": "강풍",
+      "status": "pending",
+      "settlement": null
+    },
+    {
+      "assetId": "XLU",
+      "asOfDate": "2026-11-30",
+      "forecastPolicy": "US_CLOSE",
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.143325,
+      "interval50": [
+        0.908579,
+        1.485827
+      ],
+      "interval80": [
+        0.74255,
+        1.927605
+      ],
+      "weatherPercentile252": 6.3492,
       "weatherGrade": "quiet",
       "weatherLabel": "고요",
       "status": "pending",
@@ -495,19 +495,19 @@
     },
     {
       "assetId": "XLV",
-      "asOfDate": "2026-11-27",
+      "asOfDate": "2026-11-30",
       "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.41957,
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.477456,
       "interval50": [
-        1.18068,
-        1.980065
+        1.232484,
+        2.060805
       ],
       "interval80": [
-        0.897185,
-        2.498411
+        0.945612,
+        2.600289
       ],
-      "weatherPercentile252": 78.5714,
+      "weatherPercentile252": 82.9365,
       "weatherGrade": "strong",
       "weatherLabel": "강풍",
       "status": "pending",
@@ -515,19 +515,19 @@
     },
     {
       "assetId": "XLY",
-      "asOfDate": "2026-11-27",
+      "asOfDate": "2026-11-30",
       "forecastPolicy": "US_CLOSE",
-      "createdAt": "2026-11-28T08:07:53.575268+00:00",
-      "expectedTrueRangePercent": 1.664062,
+      "createdAt": "2026-12-01T16:18:02.893585+00:00",
+      "expectedTrueRangePercent": 1.473468,
       "interval50": [
-        1.277551,
-        2.248356
+        1.131226,
+        1.99084
       ],
       "interval80": [
-        1.039301,
-        2.908781
+        0.92189,
+        2.575623
       ],
-      "weatherPercentile252": 72.2222,
+      "weatherPercentile252": 47.619,
       "weatherGrade": "normal",
       "weatherLabel": "보통",
       "status": "pending",
@@ -535,6 +535,240 @@
     }
   ],
   "recentSettlements": [
+    {
+      "assetId": "SPY",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.932602,
+      "actualTrueRangePercent": 1.018781,
+      "covered50": false,
+      "covered80": false,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "QQQ",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 2.821178,
+      "actualTrueRangePercent": 1.654406,
+      "covered50": false,
+      "covered80": false,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "IWM",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.825344,
+      "actualTrueRangePercent": 1.117644,
+      "covered50": false,
+      "covered80": false,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "XLB",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.636299,
+      "actualTrueRangePercent": 0.747842,
+      "covered50": false,
+      "covered80": false,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "VOX",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.727328,
+      "actualTrueRangePercent": 2.009828,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "XLY",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.664062,
+      "actualTrueRangePercent": 1.116949,
+      "covered50": false,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "XLP",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.079152,
+      "actualTrueRangePercent": 1.996122,
+      "covered50": false,
+      "covered80": false,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "XLE",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.829166,
+      "actualTrueRangePercent": 1.637753,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "XLF",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.34534,
+      "actualTrueRangePercent": 0.909728,
+      "covered50": false,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "XLV",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.41957,
+      "actualTrueRangePercent": 1.574372,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "XLI",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.923701,
+      "actualTrueRangePercent": 1.014743,
+      "covered50": false,
+      "covered80": false,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "XLK",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 3.66475,
+      "actualTrueRangePercent": 2.010616,
+      "covered50": false,
+      "covered80": false,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "IYR",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.110822,
+      "actualTrueRangePercent": 1.362077,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "XLU",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.156647,
+      "actualTrueRangePercent": 1.234852,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "IWD",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.290907,
+      "actualTrueRangePercent": 0.872228,
+      "covered50": false,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "IWF",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 3.111777,
+      "actualTrueRangePercent": 2.223036,
+      "covered50": false,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "MTUM",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 3.486222,
+      "actualTrueRangePercent": 3.250239,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "USMV",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.104014,
+      "actualTrueRangePercent": 0.848452,
+      "covered50": false,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "EFA",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.493922,
+      "actualTrueRangePercent": 0.606845,
+      "covered50": false,
+      "covered80": false,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "EEM",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 2.726118,
+      "actualTrueRangePercent": 3.149745,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "XLC",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.631464,
+      "actualTrueRangePercent": 2.160408,
+      "covered50": false,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "XLRE",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 1.134842,
+      "actualTrueRangePercent": 1.336656,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "TSLA",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 3.431281,
+      "actualTrueRangePercent": 4.25,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "NVDA",
+      "asOfDate": "2026-11-27",
+      "expectedTrueRangePercent": 7.605997,
+      "actualTrueRangePercent": 4.379026,
+      "covered50": false,
+      "covered80": false,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "BTCUSDT",
+      "asOfDate": "2026-11-29",
+      "expectedTrueRangePercent": 4.084869,
+      "actualTrueRangePercent": 4.585049,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
+    {
+      "assetId": "ETHUSDT",
+      "asOfDate": "2026-11-29",
+      "expectedTrueRangePercent": 4.692368,
+      "actualTrueRangePercent": 4.307095,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-01T16:18:02.239702+00:00"
+    },
     {
       "assetId": "BTCUSDT",
       "asOfDate": "2026-11-28",
@@ -570,247 +804,13 @@
       "covered50": false,
       "covered80": false,
       "settledAt": "2026-11-29T07:44:09.443120+00:00"
-    },
-    {
-      "assetId": "SPY",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 2.186694,
-      "actualTrueRangePercent": 1.73713,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "QQQ",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 3.536889,
-      "actualTrueRangePercent": 2.746365,
-      "covered50": false,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "IWM",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 2.160658,
-      "actualTrueRangePercent": 1.885672,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "XLB",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.878156,
-      "actualTrueRangePercent": 1.913688,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "VOX",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.892017,
-      "actualTrueRangePercent": 2.152359,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "XLY",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.951588,
-      "actualTrueRangePercent": 2.178913,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "XLP",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.208267,
-      "actualTrueRangePercent": 0.855906,
-      "covered50": false,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "XLE",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.892628,
-      "actualTrueRangePercent": 1.921179,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "XLF",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.492732,
-      "actualTrueRangePercent": 1.46877,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "XLV",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.749441,
-      "actualTrueRangePercent": 0.903748,
-      "covered50": false,
-      "covered80": false,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "XLI",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 2.281733,
-      "actualTrueRangePercent": 1.681501,
-      "covered50": false,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "XLK",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 4.413914,
-      "actualTrueRangePercent": 2.901344,
-      "covered50": false,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "IYR",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.234927,
-      "actualTrueRangePercent": 0.650178,
-      "covered50": false,
-      "covered80": false,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "XLU",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.240042,
-      "actualTrueRangePercent": 0.481539,
-      "covered50": false,
-      "covered80": false,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "IWD",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.405862,
-      "actualTrueRangePercent": 1.318791,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "IWF",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 3.767902,
-      "actualTrueRangePercent": 2.270816,
-      "covered50": false,
-      "covered80": false,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "MTUM",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 4.301661,
-      "actualTrueRangePercent": 3.235249,
-      "covered50": false,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "USMV",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.219513,
-      "actualTrueRangePercent": 0.984834,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "EFA",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.614837,
-      "actualTrueRangePercent": 1.391407,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "EEM",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 3.272985,
-      "actualTrueRangePercent": 3.120564,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "XLC",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.769223,
-      "actualTrueRangePercent": 2.125646,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "XLRE",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 1.283751,
-      "actualTrueRangePercent": 0.706789,
-      "covered50": false,
-      "covered80": false,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "TSLA",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 4.305667,
-      "actualTrueRangePercent": 5.534797,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "NVDA",
-      "asOfDate": "2026-11-25",
-      "expectedTrueRangePercent": 9.220343,
-      "actualTrueRangePercent": 4.413929,
-      "covered50": false,
-      "covered80": false,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "BTCUSDT",
-      "asOfDate": "2026-11-26",
-      "expectedTrueRangePercent": 4.631432,
-      "actualTrueRangePercent": 5.530126,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
-    },
-    {
-      "assetId": "ETHUSDT",
-      "asOfDate": "2026-11-26",
-      "expectedTrueRangePercent": 5.457159,
-      "actualTrueRangePercent": 6.933671,
-      "covered50": true,
-      "covered80": true,
-      "settledAt": "2026-11-28T08:07:53.136886+00:00"
     }
   ],
   "integrity": {
-    "forecastChainHead": "e944ef5fac89bf78635e8dc7e2da7c2bb0781f593339cc88d79f5b971467e73e",
-    "settlementChainHead": "82230c6101487960801f87f6624d513c9ddffe04a9b6d895167b8556680ff118",
-    "officialForecasts": 454,
-    "settlements": 428
+    "forecastChainHead": "2ccb365716e7c700ba7b84eb6eb597cb5fbc53f526e126bb0f862766d5e1db3e",
+    "settlementChainHead": "ab2631485d69f5413c5051ff336cf9a81fd9cf0c3fa378ff2043acf20107174b",
+    "officialForecasts": 480,
+    "settlements": 454
   },
   "disclosure": "예상 변동폭은 상승·하락 방향이나 매매 신호를 뜻하지 않습니다."
 }
