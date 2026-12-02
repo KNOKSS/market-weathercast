@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-01T16:18:03.908130+00:00",
+  "generatedAt": "2026-12-02T21:45:29.627321+00:00",
   "modelArtifactSha256": "fb89083281ccfa4a3688514b4bf305949005aa1cf84abcebdac6e31e5ea4b4a4",
-  "officialForecasts": 480,
-  "registeredBenchmarks": 480,
-  "settlements": 454,
+  "officialForecasts": 506,
+  "registeredBenchmarks": 506,
+  "settlements": 480,
   "unsettled": 26,
   "latestAssets": 26,
   "latestWeatherCounts": {
-    "storm": 8,
-    "strong": 12,
-    "normal": 5,
-    "quiet": 1
+    "storm": 9,
+    "normal": 7,
+    "strong": 8,
+    "quiet": 2
   },
   "performance": {
-    "settled": 454,
-    "rangeMae": 0.8620295096998923,
-    "coverage50": 0.5418502202643172,
-    "coverage80": 0.8061674008810573,
-    "tailBrierExperimental": 0.1421739172102663,
-    "atrBaselineMae": 0.9578253459966488,
-    "lastRangeBaselineMae": 1.2285441057268722
+    "settled": 480,
+    "rangeMae": 0.844577554396011,
+    "coverage50": 0.5395833333333333,
+    "coverage80": 0.8041666666666667,
+    "tailBrierExperimental": 0.13812659680683267,
+    "atrBaselineMae": 0.9516190426116222,
+    "lastRangeBaselineMae": 1.1898205249999998
   },
   "chainHeads": {
-    "forecast": "2ccb365716e7c700ba7b84eb6eb597cb5fbc53f526e126bb0f862766d5e1db3e",
-    "benchmark": "becdc4e64e56fd857b2e7aa918ba0d4e0e9b33e9cc13d9de343a036ae18dab76",
-    "settlement": "ab2631485d69f5413c5051ff336cf9a81fd9cf0c3fa378ff2043acf20107174b"
+    "forecast": "700c15325d0dec41feff7656c2bc7bf987ed160d31627b163512b224ac4df4d6",
+    "benchmark": "22d6053f0b69495d446b8383a5421a1d49bebf1b261786e2625e07299b487c96",
+    "settlement": "e3566ec00ff77814d907b0794fe7fc9fbeed14c276ecf92588ae85db2175f29d"
   }
 }
