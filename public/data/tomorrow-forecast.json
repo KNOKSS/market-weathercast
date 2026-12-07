@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T07:52:42.690724+00:00",
+  "generatedAt": "2026-12-07T08:38:52.473204+00:00",
   "model": {
     "id": "market-weather-shadow-frozen-v1",
     "version": "v2",
@@ -15,19 +15,19 @@
   "forecasts": [
     {
       "assetId": "BTCUSDT",
-      "asOfDate": "2026-12-05",
+      "asOfDate": "2026-12-06",
       "forecastPolicy": "UTC_DAILY_CLOSE",
-      "createdAt": "2026-12-06T07:52:20.337668+00:00",
-      "expectedTrueRangePercent": 9.470629,
+      "createdAt": "2026-12-07T08:38:35.974378+00:00",
+      "expectedTrueRangePercent": 6.963017,
       "interval50": [
-        7.131006,
-        12.925212
+        5.242874,
+        9.502904
       ],
       "interval80": [
-        5.241432,
-        16.846411
+        3.853618,
+        12.385857
       ],
-      "weatherPercentile252": 99.6032,
+      "weatherPercentile252": 98.8095,
       "weatherGrade": "storm",
       "weatherLabel": "폭풍",
       "status": "pending",
@@ -75,19 +75,19 @@
     },
     {
       "assetId": "ETHUSDT",
-      "asOfDate": "2026-12-05",
+      "asOfDate": "2026-12-06",
       "forecastPolicy": "UTC_DAILY_CLOSE",
-      "createdAt": "2026-12-06T07:52:20.337668+00:00",
-      "expectedTrueRangePercent": 8.77426,
+      "createdAt": "2026-12-07T08:38:35.974378+00:00",
+      "expectedTrueRangePercent": 6.642659,
       "interval50": [
-        6.635417,
-        11.919796
+        5.023422,
+        9.024026
       ],
       "interval80": [
-        4.756464,
-        16.067217
+        3.600938,
+        12.16388
       ],
-      "weatherPercentile252": 99.6032,
+      "weatherPercentile252": 98.0159,
       "weatherGrade": "storm",
       "weatherLabel": "폭풍",
       "status": "pending",
@@ -537,6 +537,24 @@
   "recentSettlements": [
     {
       "assetId": "BTCUSDT",
+      "asOfDate": "2026-12-05",
+      "expectedTrueRangePercent": 9.470629,
+      "actualTrueRangePercent": 10.098501,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-07T08:38:35.477242+00:00"
+    },
+    {
+      "assetId": "ETHUSDT",
+      "asOfDate": "2026-12-05",
+      "expectedTrueRangePercent": 8.77426,
+      "actualTrueRangePercent": 10.234214,
+      "covered50": true,
+      "covered80": true,
+      "settledAt": "2026-12-07T08:38:35.477242+00:00"
+    },
+    {
+      "assetId": "BTCUSDT",
       "asOfDate": "2026-12-04",
       "expectedTrueRangePercent": 11.469503,
       "actualTrueRangePercent": 10.981007,
@@ -786,31 +804,13 @@
       "covered50": true,
       "covered80": true,
       "settledAt": "2026-12-05T08:05:50.889389+00:00"
-    },
-    {
-      "assetId": "SPY",
-      "asOfDate": "2026-11-30",
-      "expectedTrueRangePercent": 1.739684,
-      "actualTrueRangePercent": 0.998746,
-      "covered50": false,
-      "covered80": false,
-      "settledAt": "2026-12-02T21:45:28.490808+00:00"
-    },
-    {
-      "assetId": "QQQ",
-      "asOfDate": "2026-11-30",
-      "expectedTrueRangePercent": 2.412835,
-      "actualTrueRangePercent": 1.95396,
-      "covered50": false,
-      "covered80": true,
-      "settledAt": "2026-12-02T21:45:28.490808+00:00"
     }
   ],
   "integrity": {
-    "forecastChainHead": "ab2c5098ee108f4648520f0c0024923369ac1cb1b21de8ffa398208b14dabfbc",
-    "settlementChainHead": "0a631ee832924dd459b880f946d75bb3559ff9e912cf71a9106c11d5eb8ef96d",
-    "officialForecasts": 534,
-    "settlements": 508
+    "forecastChainHead": "c822505e359969cc44dd7958b362a6c2b9423ac4b5bbd7367bf7ac3159541d6c",
+    "settlementChainHead": "f4ee1bb6f6762d4c957e844f425954d5b787005f68cb56889701ec4d767d3dc1",
+    "officialForecasts": 536,
+    "settlements": 510
   },
   "disclosure": "예상 변동폭은 상승·하락 방향이나 매매 신호를 뜻하지 않습니다."
 }
