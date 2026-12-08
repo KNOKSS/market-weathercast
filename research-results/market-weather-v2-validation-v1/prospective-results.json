@@ -1,148 +1,148 @@
 {
   "schemaVersion": 1,
   "reportId": "market-weather-v2-prospective-settlement-v1",
-  "reportAsOf": "2026-12-07T08:38:35.477242+00:00",
+  "reportAsOf": "2026-12-08T11:02:07.254592+00:00",
   "status": "checkpoint-eligible",
   "minimumCheckpointSettlements": 60,
   "recommendedCheckpointSettlements": 120,
   "counts": {
-    "forecasts": 536,
-    "benchmarks": 536,
-    "settlements": 510,
-    "pairedSettlements": 510
+    "forecasts": 562,
+    "benchmarks": 562,
+    "settlements": 536,
+    "pairedSettlements": 536
   },
   "chainHeads": {
-    "forecast": "c822505e359969cc44dd7958b362a6c2b9423ac4b5bbd7367bf7ac3159541d6c",
-    "benchmark": "c457579c7b8bbb2ab0060aec52c7c1da1ca1c2fadc114f4224941e4a7b14a923",
-    "settlement": "f4ee1bb6f6762d4c957e844f425954d5b787005f68cb56889701ec4d767d3dc1"
+    "forecast": "2654e72a8b607ac4170a2cd3b3892d0c704b0f783fb4b5d5dbf9c71a9656332d",
+    "benchmark": "c1421fd4070681c70f7639cae21acf0e83a575698f08d6b4cd9d82f9819e97d9",
+    "settlement": "a642eeb9c3a423d8e34b4a6301195980c6644de066e8babc2b4147405644c93c"
   },
   "overall": {
     "comparison": {
-      "rows": 510,
+      "rows": 536,
       "candidate": {
-        "mae": 0.8390080894970621,
-        "rmse": 1.6970688469921782,
-        "r2": 0.5871719051631769
+        "mae": 0.8388919165232704,
+        "rmse": 1.7114110223266839,
+        "r2": 0.5821426136875764
       },
       "atrBaseline": {
-        "mae": 0.9783855580685811,
-        "rmse": 1.9357406841000877,
-        "r2": 0.4628882185445786
+        "mae": 0.9679957619781021,
+        "rmse": 1.9286091081511731,
+        "r2": 0.46935037595455653
       },
       "improvement": {
-        "maePercent": 14.245658822546641,
-        "rmsePercent": 12.329742256714843,
-        "r2Delta": 0.12428368661859823,
-        "mseSkillVsAtr": 0.23139259072259488
+        "maePercent": 13.337232509263014,
+        "rmsePercent": 11.261902938574337,
+        "r2Delta": 0.11279223773301983,
+        "mseSkillVsAtr": 0.21255501299169988
       }
     },
     "coverage": {
-      "rows": 510,
-      "coverage50": 0.5352941176470588,
+      "rows": 536,
+      "coverage50": 0.5298507462686567,
       "coverage50Wilson95": [
-        0.49190547253650374,
-        0.578155047847785
+        0.48753512677795585,
+        0.571741535799804
       ],
-      "targetGap50PercentagePoints": 3.529411764705881,
-      "coverage80": 0.7980392156862746,
+      "targetGap50PercentagePoints": 2.985074626865669,
+      "coverage80": 0.8041044776119403,
       "coverage80Wilson95": [
-        0.7610276868215665,
-        0.8305944853124289
+        0.7683907909883922,
+        0.8354902090225376
       ],
-      "targetGap80PercentagePoints": -0.19607843137254832
+      "targetGap80PercentagePoints": 0.4104477611940216
     },
     "weather": {
       "quiet": {
         "label": "고요",
-        "rows": 47,
-        "actualMeanTrueRangePercent": 1.2863972553191487,
-        "actualHighRangeEventRate": 0.02127659574468085,
-        "exactGradeHitRate": 0.5333333333333333
+        "rows": 49,
+        "actualMeanTrueRangePercent": 1.2883805306122447,
+        "actualHighRangeEventRate": 0.02040816326530612,
+        "exactGradeHitRate": 0.5106382978723404
       },
       "normal": {
         "label": "보통",
-        "rows": 129,
-        "actualMeanTrueRangePercent": 1.8608362015503874,
-        "actualHighRangeEventRate": 0.031007751937984496,
-        "exactGradeHitRate": 0.6528925619834711
+        "rows": 139,
+        "actualMeanTrueRangePercent": 1.9279045107913664,
+        "actualHighRangeEventRate": 0.03597122302158273,
+        "exactGradeHitRate": 0.6335877862595419
       },
       "strong": {
         "label": "강풍",
-        "rows": 91,
-        "actualMeanTrueRangePercent": 2.0317385384615387,
-        "actualHighRangeEventRate": 0.14285714285714285,
-        "exactGradeHitRate": 0.1728395061728395
+        "rows": 96,
+        "actualMeanTrueRangePercent": 2.0204111145833337,
+        "actualHighRangeEventRate": 0.15625,
+        "exactGradeHitRate": 0.16279069767441862
       },
       "storm": {
         "label": "폭풍",
-        "rows": 243,
-        "actualMeanTrueRangePercent": 3.5487348353909463,
-        "actualHighRangeEventRate": 0.4156378600823045,
-        "exactGradeHitRate": 0.42127659574468085
+        "rows": 252,
+        "actualMeanTrueRangePercent": 3.5624251746031743,
+        "actualHighRangeEventRate": 0.4166666666666667,
+        "exactGradeHitRate": 0.42213114754098363
       }
     },
     "storm": {
-      "rows": 510,
+      "rows": 536,
       "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
       "confusionMatrix": {
-        "truePositive": 101,
-        "falsePositive": 142,
-        "falseNegative": 18,
-        "trueNegative": 249
+        "truePositive": 105,
+        "falsePositive": 147,
+        "falseNegative": 21,
+        "trueNegative": 263
       },
-      "alerts": 243,
-      "actualEvents": 119,
-      "precision": 0.4156378600823045,
+      "alerts": 252,
+      "actualEvents": 126,
+      "precision": 0.4166666666666667,
       "precisionWilson95": [
-        0.35545619261448563,
-        0.47844529137495045
+        0.357494045802278,
+        0.4783417870857936
       ],
-      "recall": 0.8487394957983193,
+      "recall": 0.8333333333333334,
       "recallWilson95": [
-        0.7735406236582529,
-        0.9021270279377052
+        0.7586147124827934,
+        0.888328111195741
       ],
-      "f1": 0.558011049723757,
-      "specificity": 0.6368286445012787,
-      "baseRate": 0.23333333333333334,
-      "lift": 1.781305114638448
+      "f1": 0.5555555555555556,
+      "specificity": 0.6414634146341464,
+      "baseRate": 0.23507462686567165,
+      "lift": 1.7724867724867726
     }
   },
   "byAsset": {
     "BTCUSDT": {
       "comparison": {
-        "rows": 27,
+        "rows": 28,
         "candidate": {
-          "mae": 1.1367006282349383,
-          "rmse": 1.6001800399039237,
-          "r2": 0.5716548180089023
+          "mae": 1.1241832239828986,
+          "rmse": 1.5783545646655397,
+          "r2": 0.573776917433775
         },
         "atrBaseline": {
-          "mae": 1.3238108971851095,
-          "rmse": 1.86092631111624,
-          "r2": 0.4206853101144785
+          "mae": 1.3385081438843756,
+          "rmse": 1.8565871653374935,
+          "r2": 0.41026281536243103
         },
         "improvement": {
-          "maePercent": 14.134214286045975,
-          "rmsePercent": 14.011638701368717,
-          "r2Delta": 0.15096950789442376,
-          "mseSkillVsAtr": 0.260600172117605
+          "maePercent": 16.01222382401814,
+          "rmsePercent": 14.98623958339043,
+          "r2Delta": 0.16351410207134398,
+          "mseSkillVsAtr": 0.27726605398273085
         }
       },
       "coverage": {
-        "rows": 27,
-        "coverage50": 0.7037037037037037,
+        "rows": 28,
+        "coverage50": 0.7142857142857143,
         "coverage50Wilson95": [
-          0.5151931703585185,
-          0.8414695953022023
+          0.5294071156670428,
+          0.8474600394333092
         ],
-        "targetGap50PercentagePoints": 20.370370370370374,
-        "coverage80": 0.8518518518518519,
+        "targetGap50PercentagePoints": 21.42857142857143,
+        "coverage80": 0.8571428571428571,
         "coverage80Wilson95": [
-          0.6752131457218702,
-          0.9408407222375568
+          0.685101978364747,
+          0.9430099468025059
         ],
-        "targetGap80PercentagePoints": 5.185185185185182
+        "targetGap80PercentagePoints": 5.714285714285705
       },
       "weather": {
         "quiet": {
@@ -168,73 +168,73 @@
         },
         "storm": {
           "label": "폭풍",
-          "rows": 18,
-          "actualMeanTrueRangePercent": 5.432332333333333,
-          "actualHighRangeEventRate": 0.3888888888888889,
-          "exactGradeHitRate": 0.3888888888888889
+          "rows": 19,
+          "actualMeanTrueRangePercent": 5.471515052631579,
+          "actualHighRangeEventRate": 0.42105263157894735,
+          "exactGradeHitRate": 0.42105263157894735
         }
       },
       "storm": {
-        "rows": 27,
+        "rows": 28,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
-          "truePositive": 7,
+          "truePositive": 8,
           "falsePositive": 11,
           "falseNegative": 1,
           "trueNegative": 8
         },
-        "alerts": 18,
-        "actualEvents": 8,
-        "precision": 0.3888888888888889,
+        "alerts": 19,
+        "actualEvents": 9,
+        "precision": 0.42105263157894735,
         "precisionWilson95": [
-          0.2030524657216362,
-          0.613809583977621
+          0.23141891282454238,
+          0.6372409646574496
         ],
-        "recall": 0.875,
+        "recall": 0.8888888888888888,
         "recallWilson95": [
-          0.5291118177871464,
-          0.9775825085499433
+          0.5650002944233439,
+          0.9801091123614551
         ],
-        "f1": 0.5384615384615385,
+        "f1": 0.5714285714285714,
         "specificity": 0.42105263157894735,
-        "baseRate": 0.2962962962962963,
-        "lift": 1.3125
+        "baseRate": 0.32142857142857145,
+        "lift": 1.3099415204678362
       }
     },
     "EEM": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.9306449611976181,
-          "rmse": 1.4988994078668447,
-          "r2": 0.43572008921030103
+          "mae": 0.9004320762301579,
+          "rmse": 1.462768230237875,
+          "r2": 0.43488533359424186
         },
         "atrBaseline": {
-          "mae": 1.0989135541297645,
-          "rmse": 1.81755930187398,
-          "r2": 0.1702891065143275
+          "mae": 1.0742116966389939,
+          "rmse": 1.7766934170706015,
+          "r2": 0.1662986084278647
         },
         "improvement": {
-          "maePercent": 15.312268403623364,
-          "rmsePercent": 17.53229694781257,
-          "r2Delta": 0.26543098269597354,
-          "mseSkillVsAtr": 0.31990779532962366
+          "maePercent": 16.17740906681241,
+          "rmsePercent": 17.66906905921472,
+          "r2Delta": 0.26858672516637716,
+          "mseSkillVsAtr": 0.3221617810423645
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.5789473684210527,
+        "rows": 20,
+        "coverage50": 0.6,
         "coverage50Wilson95": [
-          0.3627590353425504,
-          0.7685810871754576
+          0.3865815007622531,
+          0.781193467627183
         ],
-        "targetGap50PercentagePoints": 7.8947368421052655,
-        "coverage80": 0.6842105263157895,
+        "targetGap50PercentagePoints": 9.999999999999998,
+        "coverage80": 0.7,
         "coverage80Wilson95": [
-          0.46010407675327475,
-          0.8463562091220773
+          0.4810271816464765,
+          0.8545227551323956
         ],
-        "targetGap80PercentagePoints": -11.578947368421055
+        "targetGap80PercentagePoints": -10.000000000000009
       },
       "weather": {
         "quiet": {
@@ -260,73 +260,73 @@
         },
         "storm": {
           "label": "폭풍",
-          "rows": 10,
-          "actualMeanTrueRangePercent": 3.7299529,
-          "actualHighRangeEventRate": 0.3,
-          "exactGradeHitRate": 0.3
+          "rows": 11,
+          "actualMeanTrueRangePercent": 3.5999588181818183,
+          "actualHighRangeEventRate": 0.2727272727272727,
+          "exactGradeHitRate": 0.2727272727272727
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 3,
-          "falsePositive": 7,
+          "falsePositive": 8,
           "falseNegative": 0,
           "trueNegative": 9
         },
-        "alerts": 10,
+        "alerts": 11,
         "actualEvents": 3,
-        "precision": 0.3,
+        "precision": 0.2727272727272727,
         "precisionWilson95": [
-          0.10779126740630099,
-          0.6032218525388546
+          0.09746059290024889,
+          0.5656453011761291
         ],
         "recall": 1.0,
         "recallWilson95": [
           0.4385029682449546,
           1.0
         ],
-        "f1": 0.4615384615384615,
-        "specificity": 0.5625,
-        "baseRate": 0.15789473684210525,
-        "lift": 1.9000000000000001
+        "f1": 0.42857142857142855,
+        "specificity": 0.5294117647058824,
+        "baseRate": 0.15,
+        "lift": 1.8181818181818181
       }
     },
     "EFA": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.41035342488567844,
-          "rmse": 0.5042006026533272,
-          "r2": 0.5047772335587486
+          "mae": 0.43045162003053095,
+          "rmse": 0.5239277692401723,
+          "r2": 0.478282078436181
         },
         "atrBaseline": {
-          "mae": 0.4947589209005125,
-          "rmse": 0.6420643081622748,
-          "r2": 0.19693455695764484
+          "mae": 0.5161739120676478,
+          "rmse": 0.6589659469891437,
+          "r2": 0.1746866596030271
         },
         "improvement": {
-          "maePercent": 17.05992402546422,
-          "rmsePercent": 21.47194661910782,
-          "r2Delta": 0.30784267660110376,
-          "mseSkillVsAtr": 0.3833344832207749
+          "maePercent": 16.607250004894173,
+          "rmsePercent": 20.49243642497298,
+          "r2Delta": 0.3035954188331539,
+          "mseSkillVsAtr": 0.3678547334363037
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.5789473684210527,
+        "rows": 20,
+        "coverage50": 0.55,
         "coverage50Wilson95": [
-          0.3627590353425504,
-          0.7685810871754576
+          0.34208534245034233,
+          0.7418021417443759
         ],
-        "targetGap50PercentagePoints": 7.8947368421052655,
-        "coverage80": 0.7894736842105263,
+        "targetGap50PercentagePoints": 5.000000000000004,
+        "coverage80": 0.75,
         "coverage80Wilson95": [
-          0.5666572155618583,
-          0.9149232336708375
+          0.531299122381256,
+          0.8881382985923343
         ],
-        "targetGap80PercentagePoints": -1.0526315789473717
+        "targetGap80PercentagePoints": -5.000000000000004
       },
       "weather": {
         "quiet": {
@@ -338,10 +338,10 @@
         },
         "normal": {
           "label": "보통",
-          "rows": 3,
-          "actualMeanTrueRangePercent": 0.8017696666666666,
+          "rows": 4,
+          "actualMeanTrueRangePercent": 0.70963625,
           "actualHighRangeEventRate": 0.0,
-          "exactGradeHitRate": 1.0
+          "exactGradeHitRate": 0.6666666666666666
         },
         "strong": {
           "label": "강풍",
@@ -359,13 +359,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 3,
           "falsePositive": 4,
           "falseNegative": 0,
-          "trueNegative": 12
+          "trueNegative": 13
         },
         "alerts": 7,
         "actualEvents": 3,
@@ -380,45 +380,45 @@
           1.0
         ],
         "f1": 0.6,
-        "specificity": 0.75,
-        "baseRate": 0.15789473684210525,
-        "lift": 2.7142857142857144
+        "specificity": 0.7647058823529411,
+        "baseRate": 0.15,
+        "lift": 2.857142857142857
       }
     },
     "ETHUSDT": {
       "comparison": {
-        "rows": 27,
+        "rows": 28,
         "candidate": {
-          "mae": 1.589665010945181,
-          "rmse": 2.0536389759757685,
-          "r2": 0.4696625239601302
+          "mae": 1.5472553932635733,
+          "rmse": 2.0180653179673977,
+          "r2": 0.4757373982460592
         },
         "atrBaseline": {
-          "mae": 1.988850055663085,
-          "rmse": 2.439691945346261,
-          "r2": 0.25153050324118165
+          "mae": 1.9279688142431028,
+          "rmse": 2.3963317865904243,
+          "r2": 0.2607823325956319
         },
         "improvement": {
-          "maePercent": 20.07114832921958,
-          "rmsePercent": 15.82384079706837,
-          "r2Delta": 0.21813202071894855,
-          "mseSkillVsAtr": 0.2914374221842708
+          "maePercent": 19.746866140518616,
+          "rmsePercent": 15.78522935512348,
+          "r2Delta": 0.21495506565042732,
+          "mseSkillVsAtr": 0.29078724052308424
         }
       },
       "coverage": {
-        "rows": 27,
-        "coverage50": 0.5555555555555556,
+        "rows": 28,
+        "coverage50": 0.5714285714285714,
         "coverage50Wilson95": [
-          0.3731302451322448,
-          0.72414141822977
+          0.3907078562746876,
+          0.734914528758763
         ],
-        "targetGap50PercentagePoints": 5.555555555555558,
-        "coverage80": 0.8888888888888888,
+        "targetGap50PercentagePoints": 7.14285714285714,
+        "coverage80": 0.8928571428571429,
         "coverage80Wilson95": [
-          0.7194219918172017,
-          0.9614796517169016
+          0.7280414845132785,
+          0.9628816331707
         ],
-        "targetGap80PercentagePoints": 8.888888888888879
+        "targetGap80PercentagePoints": 9.285714285714286
       },
       "weather": {
         "quiet": {
@@ -444,73 +444,73 @@
         },
         "storm": {
           "label": "폭풍",
-          "rows": 14,
-          "actualMeanTrueRangePercent": 6.689755857142856,
-          "actualHighRangeEventRate": 0.42857142857142855,
-          "exactGradeHitRate": 0.42857142857142855
+          "rows": 15,
+          "actualMeanTrueRangePercent": 6.7134291333333325,
+          "actualHighRangeEventRate": 0.4666666666666667,
+          "exactGradeHitRate": 0.4666666666666667
         }
       },
       "storm": {
-        "rows": 27,
+        "rows": 28,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
-          "truePositive": 6,
+          "truePositive": 7,
           "falsePositive": 8,
           "falseNegative": 0,
           "trueNegative": 13
         },
-        "alerts": 14,
-        "actualEvents": 6,
-        "precision": 0.42857142857142855,
+        "alerts": 15,
+        "actualEvents": 7,
+        "precision": 0.4666666666666667,
         "precisionWilson95": [
-          0.21380798904474121,
-          0.6740935542034926
+          0.24809535365737387,
+          0.698830199745016
         ],
         "recall": 1.0,
         "recallWilson95": [
-          0.6096657120978346,
+          0.6456695649333126,
           1.0
         ],
-        "f1": 0.6,
+        "f1": 0.6363636363636364,
         "specificity": 0.6190476190476191,
-        "baseRate": 0.2222222222222222,
-        "lift": 1.9285714285714286
+        "baseRate": 0.25,
+        "lift": 1.8666666666666667
       }
     },
     "IWD": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.41971198016329425,
-          "rmse": 0.5478391522265064,
-          "r2": 0.45075518216511345
+          "mae": 0.4043174689394696,
+          "rmse": 0.5345526682459721,
+          "r2": 0.44976012352805805
         },
         "atrBaseline": {
-          "mae": 0.4788001411020517,
-          "rmse": 0.6129730887464151,
-          "r2": 0.3123892604227855
+          "mae": 0.46642136185801925,
+          "rmse": 0.5996852898987465,
+          "r2": 0.30750307495023765
         },
         "improvement": {
-          "maePercent": 12.34088210641596,
-          "rmsePercent": 10.62590474454816,
-          "r2Delta": 0.13836592174232798,
-          "mseSkillVsAtr": 0.20122710972694213
+          "maePercent": 13.31497611326265,
+          "rmsePercent": 10.861133789653506,
+          "r2Delta": 0.1422570485778204,
+          "mseSkillVsAtr": 0.2054262530733948
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.42105263157894735,
+        "rows": 20,
+        "coverage50": 0.45,
         "coverage50Wilson95": [
-          0.23141891282454238,
-          0.6372409646574496
+          0.2581978582556243,
+          0.6579146575496577
         ],
-        "targetGap50PercentagePoints": -7.8947368421052655,
-        "coverage80": 0.7368421052631579,
+        "targetGap50PercentagePoints": -4.999999999999999,
+        "coverage80": 0.75,
         "coverage80Wilson95": [
-          0.5120844910218489,
-          0.8819358765321748
+          0.531299122381256,
+          0.8881382985923343
         ],
-        "targetGap80PercentagePoints": -6.3157894736842195
+        "targetGap80PercentagePoints": -5.000000000000004
       },
       "weather": {
         "quiet": {
@@ -529,8 +529,8 @@
         },
         "strong": {
           "label": "강풍",
-          "rows": 3,
-          "actualMeanTrueRangePercent": 0.7396963333333334,
+          "rows": 4,
+          "actualMeanTrueRangePercent": 0.8443510000000001,
           "actualHighRangeEventRate": 0.0,
           "exactGradeHitRate": 0.0
         },
@@ -543,13 +543,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 4,
           "falsePositive": 8,
           "falseNegative": 0,
-          "trueNegative": 7
+          "trueNegative": 8
         },
         "alerts": 12,
         "actualEvents": 4,
@@ -564,45 +564,45 @@
           1.0
         ],
         "f1": 0.5,
-        "specificity": 0.4666666666666667,
-        "baseRate": 0.21052631578947367,
-        "lift": 1.5833333333333333
+        "specificity": 0.5,
+        "baseRate": 0.2,
+        "lift": 1.6666666666666665
       }
     },
     "IWF": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 1.094272501432192,
-          "rmse": 1.5466895096624036,
-          "r2": 0.4429951428063895
+          "mae": 1.0921205556343092,
+          "rmse": 1.5257426453685505,
+          "r2": 0.4322546452017868
         },
         "atrBaseline": {
-          "mae": 1.2545259739766748,
-          "rmse": 1.8762598934427057,
-          "r2": 0.18033065530042602
+          "mae": 1.2401728762493525,
+          "rmse": 1.8415029078986425,
+          "r2": 0.17294224695363203
         },
         "improvement": {
-          "maePercent": 12.774025876602728,
-          "rmsePercent": 17.565284262170156,
-          "r2Delta": 0.2626644875059635,
-          "mseSkillVsAtr": 0.3204517641223189
+          "maePercent": 11.938038917831925,
+          "rmsePercent": 17.146878301181133,
+          "r2Delta": 0.2593123982481548,
+          "mseSkillVsAtr": 0.31353602247607104
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.3684210526315789,
+        "rows": 20,
+        "coverage50": 0.35,
         "coverage50Wilson95": [
-          0.19149512745135072,
-          0.5896046683519693
+          0.18119182410108206,
+          0.5671457233147638
         ],
-        "targetGap50PercentagePoints": -13.157894736842108,
-        "coverage80": 0.631578947368421,
+        "targetGap50PercentagePoints": -15.000000000000002,
+        "coverage80": 0.65,
         "coverage80Wilson95": [
-          0.41039533164803066,
-          0.8085048725486492
+          0.43285427668523624,
+          0.818808175898918
         ],
-        "targetGap80PercentagePoints": -16.842105263157904
+        "targetGap80PercentagePoints": -15.000000000000002
       },
       "weather": {
         "quiet": {
@@ -628,73 +628,73 @@
         },
         "storm": {
           "label": "폭풍",
-          "rows": 14,
-          "actualMeanTrueRangePercent": 3.4208215714285717,
-          "actualHighRangeEventRate": 0.42857142857142855,
-          "exactGradeHitRate": 0.42857142857142855
+          "rows": 15,
+          "actualMeanTrueRangePercent": 3.341224466666667,
+          "actualHighRangeEventRate": 0.4,
+          "exactGradeHitRate": 0.4
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 6,
-          "falsePositive": 8,
+          "falsePositive": 9,
           "falseNegative": 0,
           "trueNegative": 5
         },
-        "alerts": 14,
+        "alerts": 15,
         "actualEvents": 6,
-        "precision": 0.42857142857142855,
+        "precision": 0.4,
         "precisionWilson95": [
-          0.21380798904474121,
-          0.6740935542034926
+          0.1982449614134158,
+          0.6425316987937539
         ],
         "recall": 1.0,
         "recallWilson95": [
           0.6096657120978346,
           1.0
         ],
-        "f1": 0.6,
-        "specificity": 0.38461538461538464,
-        "baseRate": 0.3157894736842105,
-        "lift": 1.3571428571428572
+        "f1": 0.5714285714285715,
+        "specificity": 0.35714285714285715,
+        "baseRate": 0.3,
+        "lift": 1.3333333333333335
       }
     },
     "IWM": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.509326423189194,
-          "rmse": 0.5996142970113666,
-          "r2": 0.5267213231993008
+          "mae": 0.49420486663172636,
+          "rmse": 0.5862599449176331,
+          "r2": 0.5240793288612935
         },
         "atrBaseline": {
-          "mae": 0.604457152315475,
-          "rmse": 0.7537122781623701,
-          "r2": 0.25220224096593824
+          "mae": 0.5785556392067528,
+          "rmse": 0.7348820100581093,
+          "r2": 0.25219329545174696
         },
         "improvement": {
-          "maePercent": 15.738208864245676,
-          "rmsePercent": 20.445199795167273,
-          "r2Delta": 0.2745190822333625,
-          "mseSkillVsAtr": 0.3671033764369146
+          "maePercent": 14.579543756703893,
+          "rmsePercent": 20.2239356939387,
+          "r2Delta": 0.27188603340954653,
+          "mseSkillVsAtr": 0.3635779563835171
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.42105263157894735,
+        "rows": 20,
+        "coverage50": 0.45,
         "coverage50Wilson95": [
-          0.23141891282454238,
-          0.6372409646574496
+          0.2581978582556243,
+          0.6579146575496577
         ],
-        "targetGap50PercentagePoints": -7.8947368421052655,
-        "coverage80": 0.8421052631578947,
+        "targetGap50PercentagePoints": -4.999999999999999,
+        "coverage80": 0.85,
         "coverage80Wilson95": [
-          0.6243452472967093,
-          0.9447952836146585
+          0.6395811352592431,
+          0.9476312541037835
         ],
-        "targetGap80PercentagePoints": 4.210526315789465
+        "targetGap80PercentagePoints": 4.999999999999993
       },
       "weather": {
         "quiet": {
@@ -706,10 +706,10 @@
         },
         "normal": {
           "label": "보통",
-          "rows": 6,
-          "actualMeanTrueRangePercent": 1.5676255,
+          "rows": 7,
+          "actualMeanTrueRangePercent": 1.598002714285714,
           "actualHighRangeEventRate": 0.0,
-          "exactGradeHitRate": 0.8
+          "exactGradeHitRate": 0.8333333333333334
         },
         "strong": {
           "label": "강풍",
@@ -727,13 +727,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 4,
           "falsePositive": 4,
           "falseNegative": 0,
-          "trueNegative": 11
+          "trueNegative": 12
         },
         "alerts": 8,
         "actualEvents": 4,
@@ -748,45 +748,45 @@
           1.0
         ],
         "f1": 0.6666666666666666,
-        "specificity": 0.7333333333333333,
-        "baseRate": 0.21052631578947367,
-        "lift": 2.375
+        "specificity": 0.75,
+        "baseRate": 0.2,
+        "lift": 2.5
       }
     },
     "IYR": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.32429630970599443,
-          "rmse": 0.3940815107994045,
-          "r2": 0.2819709258007541
+          "mae": 0.3303056367252292,
+          "rmse": 0.39675367105734666,
+          "r2": 0.23518964216777094
         },
         "atrBaseline": {
-          "mae": 0.28890955045698535,
-          "rmse": 0.39310435948665484,
-          "r2": 0.28552731285639765
+          "mae": 0.2819418900481657,
+          "rmse": 0.3846073849406171,
+          "r2": 0.28130091622890807
         },
         "improvement": {
-          "maePercent": -12.248386802387028,
-          "rmsePercent": -0.2485730033688017,
-          "r2Delta": -0.0035563870556435395,
-          "mseSkillVsAtr": -0.004977638921176419
+          "maePercent": -17.153799553802113,
+          "rmsePercent": -3.1581000761607707,
+          "r2Delta": -0.04611127406113713,
+          "mseSkillVsAtr": -0.06415936113232035
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.5789473684210527,
+        "rows": 20,
+        "coverage50": 0.55,
         "coverage50Wilson95": [
-          0.3627590353425504,
-          0.7685810871754576
+          0.34208534245034233,
+          0.7418021417443759
         ],
-        "targetGap50PercentagePoints": 7.8947368421052655,
-        "coverage80": 0.8947368421052632,
+        "targetGap50PercentagePoints": 5.000000000000004,
+        "coverage80": 0.9,
         "coverage80Wilson95": [
-          0.6860591728889099,
-          0.9706414397011299
+          0.6989663547715128,
+          0.9721335187862319
         ],
-        "targetGap80PercentagePoints": 9.473684210526311
+        "targetGap80PercentagePoints": 9.999999999999998
       },
       "weather": {
         "quiet": {
@@ -798,10 +798,10 @@
         },
         "normal": {
           "label": "보통",
-          "rows": 8,
-          "actualMeanTrueRangePercent": 1.0964108750000001,
+          "rows": 9,
+          "actualMeanTrueRangePercent": 1.1394854444444447,
           "actualHighRangeEventRate": 0.0,
-          "exactGradeHitRate": 0.625
+          "exactGradeHitRate": 0.6666666666666666
         },
         "strong": {
           "label": "강풍",
@@ -819,13 +819,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 2,
           "falsePositive": 3,
           "falseNegative": 1,
-          "trueNegative": 13
+          "trueNegative": 14
         },
         "alerts": 5,
         "actualEvents": 3,
@@ -840,45 +840,45 @@
           0.9385080552796037
         ],
         "f1": 0.5,
-        "specificity": 0.8125,
-        "baseRate": 0.15789473684210525,
-        "lift": 2.5333333333333337
+        "specificity": 0.8235294117647058,
+        "baseRate": 0.15,
+        "lift": 2.666666666666667
       }
     },
     "MTUM": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.8660611007482082,
-          "rmse": 1.116094559708258,
-          "r2": 0.5679324983513794
+          "mae": 0.8242362110375774,
+          "rmse": 1.087854499625073,
+          "r2": 0.569802791380535
         },
         "atrBaseline": {
-          "mae": 1.1055984759412727,
-          "rmse": 1.3803459302816246,
-          "r2": 0.33911560462904244
+          "mae": 1.0767419693470703,
+          "rmse": 1.3505743527908118,
+          "r2": 0.3369245330614812
         },
         "improvement": {
-          "maePercent": 21.66585613182306,
-          "rmsePercent": 19.1438511735571,
-          "r2Delta": 0.22881689372233693,
-          "mseSkillVsAtr": 0.3462283196956115
+          "maePercent": 23.450907041601702,
+          "rmsePercent": 19.45245388547898,
+          "r2Delta": 0.23287825831905384,
+          "mseSkillVsAtr": 0.351209281492911
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.5789473684210527,
+        "rows": 20,
+        "coverage50": 0.6,
         "coverage50Wilson95": [
-          0.3627590353425504,
-          0.7685810871754576
+          0.3865815007622531,
+          0.781193467627183
         ],
-        "targetGap50PercentagePoints": 7.8947368421052655,
-        "coverage80": 0.8421052631578947,
+        "targetGap50PercentagePoints": 9.999999999999998,
+        "coverage80": 0.85,
         "coverage80Wilson95": [
-          0.6243452472967093,
-          0.9447952836146585
+          0.6395811352592431,
+          0.9476312541037835
         ],
-        "targetGap80PercentagePoints": 4.210526315789465
+        "targetGap80PercentagePoints": 4.999999999999993
       },
       "weather": {
         "quiet": {
@@ -897,8 +897,8 @@
         },
         "strong": {
           "label": "강풍",
-          "rows": 2,
-          "actualMeanTrueRangePercent": 1.837622,
+          "rows": 3,
+          "actualMeanTrueRangePercent": 2.138729666666667,
           "actualHighRangeEventRate": 0.0,
           "exactGradeHitRate": 0.0
         },
@@ -911,13 +911,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 6,
           "falsePositive": 7,
           "falseNegative": 0,
-          "trueNegative": 6
+          "trueNegative": 7
         },
         "alerts": 13,
         "actualEvents": 6,
@@ -932,45 +932,45 @@
           1.0
         ],
         "f1": 0.631578947368421,
-        "specificity": 0.46153846153846156,
-        "baseRate": 0.3157894736842105,
-        "lift": 1.4615384615384617
+        "specificity": 0.5,
+        "baseRate": 0.3,
+        "lift": 1.5384615384615385
       }
     },
     "NVDA": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 3.7091034901356026,
-          "rmse": 6.51340318205639,
-          "r2": 0.26612759867704616
+          "mae": 3.5295530310820467,
+          "rmse": 6.348535049498652,
+          "r2": 0.2664645273298162
         },
         "atrBaseline": {
-          "mae": 4.24673486925444,
-          "rmse": 7.3942765415248575,
-          "r2": 0.054207187420020064
+          "mae": 4.041157490434285,
+          "rmse": 7.207112672501034,
+          "r2": 0.05464113610690435
         },
         "improvement": {
-          "maePercent": 12.659876250132477,
-          "rmsePercent": 11.912907970396422,
-          "r2Delta": 0.2119204112570261,
-          "mseSkillVsAtr": 0.2240664217768149
+          "maePercent": 12.659849574366842,
+          "rmsePercent": 11.912920777252612,
+          "r2Delta": 0.21182339122291183,
+          "mseSkillVsAtr": 0.2240666474005426
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.47368421052631576,
+        "rows": 20,
+        "coverage50": 0.5,
         "coverage50Wilson95": [
-          0.2732980516117956,
-          0.6829219075488682
+          0.2992980081982123,
+          0.7007019918017877
         ],
-        "targetGap50PercentagePoints": -2.631578947368424,
-        "coverage80": 0.6842105263157895,
+        "targetGap50PercentagePoints": 0.0,
+        "coverage80": 0.7,
         "coverage80Wilson95": [
-          0.46010407675327475,
-          0.8463562091220773
+          0.4810271816464765,
+          0.8545227551323956
         ],
-        "targetGap80PercentagePoints": -11.578947368421055
+        "targetGap80PercentagePoints": -10.000000000000009
       },
       "weather": {
         "quiet": {
@@ -996,73 +996,73 @@
         },
         "storm": {
           "label": "폭풍",
-          "rows": 13,
-          "actualMeanTrueRangePercent": 9.869893615384616,
-          "actualHighRangeEventRate": 0.6153846153846154,
-          "exactGradeHitRate": 0.6153846153846154
+          "rows": 14,
+          "actualMeanTrueRangePercent": 9.796288285714285,
+          "actualHighRangeEventRate": 0.6428571428571429,
+          "exactGradeHitRate": 0.6428571428571429
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
-          "truePositive": 8,
+          "truePositive": 9,
           "falsePositive": 5,
           "falseNegative": 2,
           "trueNegative": 4
         },
-        "alerts": 13,
-        "actualEvents": 10,
-        "precision": 0.6153846153846154,
+        "alerts": 14,
+        "actualEvents": 11,
+        "precision": 0.6428571428571429,
         "precisionWilson95": [
-          0.355228915126657,
-          0.8229029220223743
+          0.38764423103907397,
+          0.8365526824644587
         ],
-        "recall": 0.8,
+        "recall": 0.8181818181818182,
         "recallWilson95": [
-          0.49016247153664183,
-          0.9433178485456247
+          0.523019438039156,
+          0.9486323102539149
         ],
-        "f1": 0.6956521739130435,
+        "f1": 0.7200000000000001,
         "specificity": 0.4444444444444444,
-        "baseRate": 0.5263157894736842,
-        "lift": 1.1692307692307693
+        "baseRate": 0.55,
+        "lift": 1.1688311688311688
       }
     },
     "QQQ": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.8801526796723119,
-          "rmse": 1.3465200851326635,
-          "r2": 0.48345010516820874
+          "mae": 0.8746631063425149,
+          "rmse": 1.323681737659403,
+          "r2": 0.4781044488159708
         },
         "atrBaseline": {
-          "mae": 1.1218932381802644,
-          "rmse": 1.6339114529035834,
-          "r2": 0.239422209233631
+          "mae": 1.116440952702592,
+          "rmse": 1.6085634305010472,
+          "r2": 0.22928675454538605
         },
         "improvement": {
-          "maePercent": 21.54755464076609,
-          "rmsePercent": 17.589164165549107,
-          "r2Delta": 0.24402789593457774,
-          "mseSkillVsAtr": 0.3208454137067184
+          "maePercent": 21.656124829065114,
+          "rmsePercent": 17.710317631236162,
+          "r2Delta": 0.24881769427058475,
+          "mseSkillVsAtr": 0.3228408175647959
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.5263157894736842,
+        "rows": 20,
+        "coverage50": 0.5,
         "coverage50Wilson95": [
-          0.3170780924511316,
-          0.7267019483882042
+          0.2992980081982123,
+          0.7007019918017877
         ],
-        "targetGap50PercentagePoints": 2.631578947368418,
-        "coverage80": 0.631578947368421,
+        "targetGap50PercentagePoints": 0.0,
+        "coverage80": 0.65,
         "coverage80Wilson95": [
-          0.41039533164803066,
-          0.8085048725486492
+          0.43285427668523624,
+          0.818808175898918
         ],
-        "targetGap80PercentagePoints": -16.842105263157904
+        "targetGap80PercentagePoints": -15.000000000000002
       },
       "weather": {
         "quiet": {
@@ -1088,73 +1088,73 @@
         },
         "storm": {
           "label": "폭풍",
-          "rows": 14,
-          "actualMeanTrueRangePercent": 3.232561571428572,
-          "actualHighRangeEventRate": 0.42857142857142855,
-          "exactGradeHitRate": 0.42857142857142855
+          "rows": 15,
+          "actualMeanTrueRangePercent": 3.150816066666667,
+          "actualHighRangeEventRate": 0.4,
+          "exactGradeHitRate": 0.4
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 6,
-          "falsePositive": 8,
+          "falsePositive": 9,
           "falseNegative": 0,
           "trueNegative": 5
         },
-        "alerts": 14,
+        "alerts": 15,
         "actualEvents": 6,
-        "precision": 0.42857142857142855,
+        "precision": 0.4,
         "precisionWilson95": [
-          0.21380798904474121,
-          0.6740935542034926
+          0.1982449614134158,
+          0.6425316987937539
         ],
         "recall": 1.0,
         "recallWilson95": [
           0.6096657120978346,
           1.0
         ],
-        "f1": 0.6,
-        "specificity": 0.38461538461538464,
-        "baseRate": 0.3157894736842105,
-        "lift": 1.3571428571428572
+        "f1": 0.5714285714285715,
+        "specificity": 0.35714285714285715,
+        "baseRate": 0.3,
+        "lift": 1.3333333333333335
       }
     },
     "SPY": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.7206235057859764,
-          "rmse": 1.0060220105461586,
-          "r2": 0.44065637388801926
+          "mae": 0.713707793731919,
+          "rmse": 0.9891564463755074,
+          "r2": 0.4345146994399397
         },
         "atrBaseline": {
-          "mae": 0.8503093632944457,
-          "rmse": 1.202502426816441,
-          "r2": 0.20083647978355512
+          "mae": 0.8443569223342411,
+          "rmse": 1.1834055016525928,
+          "r2": 0.1906087281162352
         },
         "improvement": {
-          "maePercent": 15.251608779893157,
-          "rmsePercent": 16.339294781338076,
-          "r2Delta": 0.23981989410446414,
-          "mseSkillVsAtr": 0.3000886402316153
+          "maePercent": 15.473211049320243,
+          "rmsePercent": 16.414412051137337,
+          "r2Delta": 0.2439059713237045,
+          "mseSkillVsAtr": 0.3013449487242945
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.3157894736842105,
+        "rows": 20,
+        "coverage50": 0.3,
         "coverage50Wilson95": [
-          0.1536437908779228,
-          0.5398959232467253
+          0.1454772448676043,
+          0.5189728183535235
         ],
-        "targetGap50PercentagePoints": -18.42105263157895,
-        "coverage80": 0.631578947368421,
+        "targetGap50PercentagePoints": -20.0,
+        "coverage80": 0.65,
         "coverage80Wilson95": [
-          0.41039533164803066,
-          0.8085048725486492
+          0.43285427668523624,
+          0.818808175898918
         ],
-        "targetGap80PercentagePoints": -16.842105263157904
+        "targetGap80PercentagePoints": -15.000000000000002
       },
       "weather": {
         "quiet": {
@@ -1180,73 +1180,73 @@
         },
         "storm": {
           "label": "폭풍",
-          "rows": 13,
-          "actualMeanTrueRangePercent": 2.148209230769231,
-          "actualHighRangeEventRate": 0.3076923076923077,
-          "exactGradeHitRate": 0.3076923076923077
+          "rows": 14,
+          "actualMeanTrueRangePercent": 2.0846305714285718,
+          "actualHighRangeEventRate": 0.2857142857142857,
+          "exactGradeHitRate": 0.2857142857142857
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 4,
-          "falsePositive": 9,
+          "falsePositive": 10,
           "falseNegative": 0,
           "trueNegative": 6
         },
-        "alerts": 13,
+        "alerts": 14,
         "actualEvents": 4,
-        "precision": 0.3076923076923077,
+        "precision": 0.2857142857142857,
         "precisionWilson95": [
-          0.12680703655710515,
-          0.5763065681945096
+          0.11721378644576919,
+          0.5464908432989318
         ],
         "recall": 1.0,
         "recallWilson95": [
           0.5101091635454027,
           1.0
         ],
-        "f1": 0.47058823529411764,
-        "specificity": 0.4,
-        "baseRate": 0.21052631578947367,
-        "lift": 1.4615384615384617
+        "f1": 0.4444444444444445,
+        "specificity": 0.375,
+        "baseRate": 0.2,
+        "lift": 1.4285714285714284
       }
     },
     "TSLA": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 1.743463833617461,
-          "rmse": 2.5808114992863986,
-          "r2": 0.20428226496331947
+          "mae": 2.138897908869923,
+          "rmse": 3.314476440864187,
+          "r2": 0.00626561307901452
         },
         "atrBaseline": {
-          "mae": 1.8387037032638722,
-          "rmse": 2.664630593026468,
-          "r2": 0.15175660409273317
+          "mae": 2.1742072992125925,
+          "rmse": 3.224797919156599,
+          "r2": 0.059312321997081585
         },
         "improvement": {
-          "maePercent": 5.179729038308426,
-          "rmsePercent": 3.1456177812950967,
-          "r2Delta": 0.0525256608705863,
-          "mseSkillVsAtr": 0.06192286450330198
+          "maePercent": 1.6240121333166875,
+          "rmsePercent": -2.7809036087148713,
+          "r2Delta": -0.053046708918067065,
+          "mseSkillVsAtr": -0.056391414662393835
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.5789473684210527,
+        "rows": 20,
+        "coverage50": 0.55,
         "coverage50Wilson95": [
-          0.3627590353425504,
-          0.7685810871754576
+          0.34208534245034233,
+          0.7418021417443759
         ],
-        "targetGap50PercentagePoints": 7.8947368421052655,
-        "coverage80": 0.6842105263157895,
+        "targetGap50PercentagePoints": 5.000000000000004,
+        "coverage80": 0.65,
         "coverage80Wilson95": [
-          0.46010407675327475,
-          0.8463562091220773
+          0.43285427668523624,
+          0.818808175898918
         ],
-        "targetGap80PercentagePoints": -11.578947368421055
+        "targetGap80PercentagePoints": -15.000000000000002
       },
       "weather": {
         "quiet": {
@@ -1258,10 +1258,10 @@
         },
         "normal": {
           "label": "보통",
-          "rows": 11,
-          "actualMeanTrueRangePercent": 3.5089044545454553,
-          "actualHighRangeEventRate": 0.09090909090909091,
-          "exactGradeHitRate": 0.6
+          "rows": 12,
+          "actualMeanTrueRangePercent": 4.2910114166666675,
+          "actualHighRangeEventRate": 0.16666666666666666,
+          "exactGradeHitRate": 0.5454545454545454
         },
         "strong": {
           "label": "강풍",
@@ -1279,66 +1279,66 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 1,
           "falsePositive": 1,
-          "falseNegative": 4,
+          "falseNegative": 5,
           "trueNegative": 13
         },
         "alerts": 2,
-        "actualEvents": 5,
+        "actualEvents": 6,
         "precision": 0.5,
         "precisionWilson95": [
           0.09453120573423074,
           0.9054687942657693
         ],
-        "recall": 0.2,
+        "recall": 0.16666666666666666,
         "recallWilson95": [
-          0.03622410863243014,
-          0.6244653702374747
+          0.030053369748306635,
+          0.5635028221864702
         ],
-        "f1": 0.28571428571428575,
+        "f1": 0.25,
         "specificity": 0.9285714285714286,
-        "baseRate": 0.2631578947368421,
-        "lift": 1.9000000000000001
+        "baseRate": 0.3,
+        "lift": 1.6666666666666667
       }
     },
     "USMV": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.3706366176886,
-          "rmse": 0.5089133182434318,
-          "r2": 0.42057397845024613
+          "mae": 0.3729288696991761,
+          "rmse": 0.504693942681726,
+          "r2": 0.4015253730371887
         },
         "atrBaseline": {
-          "mae": 0.4329428184186109,
-          "rmse": 0.5711370477008014,
-          "r2": 0.2702215635127915
+          "mae": 0.413697989788753,
+          "rmse": 0.556779195894068,
+          "r2": 0.27162411823036714
         },
         "improvement": {
-          "maePercent": 14.391323306295664,
-          "rmsePercent": 10.894710771759717,
-          "r2Delta": 0.15035241493745466,
-          "mseSkillVsAtr": 0.2060247431551646
+          "maePercent": 9.854802560291597,
+          "rmsePercent": 9.354741268431248,
+          "r2Delta": 0.12990125480682158,
+          "mseSkillVsAtr": 0.17834370694869583
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.5789473684210527,
+        "rows": 20,
+        "coverage50": 0.55,
         "coverage50Wilson95": [
-          0.3627590353425504,
-          0.7685810871754576
+          0.34208534245034233,
+          0.7418021417443759
         ],
-        "targetGap50PercentagePoints": 7.8947368421052655,
-        "coverage80": 0.6842105263157895,
+        "targetGap50PercentagePoints": 5.000000000000004,
+        "coverage80": 0.7,
         "coverage80Wilson95": [
-          0.46010407675327475,
-          0.8463562091220773
+          0.4810271816464765,
+          0.8545227551323956
         ],
-        "targetGap80PercentagePoints": -11.578947368421055
+        "targetGap80PercentagePoints": -10.000000000000009
       },
       "weather": {
         "quiet": {
@@ -1357,9 +1357,9 @@
         },
         "strong": {
           "label": "강풍",
-          "rows": 3,
-          "actualMeanTrueRangePercent": 1.1069283333333333,
-          "actualHighRangeEventRate": 0.3333333333333333,
+          "rows": 4,
+          "actualMeanTrueRangePercent": 1.16133875,
+          "actualHighRangeEventRate": 0.5,
           "exactGradeHitRate": 0.0
         },
         "storm": {
@@ -1371,66 +1371,66 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 5,
           "falsePositive": 6,
-          "falseNegative": 1,
+          "falseNegative": 2,
           "trueNegative": 7
         },
         "alerts": 11,
-        "actualEvents": 6,
+        "actualEvents": 7,
         "precision": 0.45454545454545453,
         "precisionWilson95": [
           0.21271271622459764,
           0.719908462590678
         ],
-        "recall": 0.8333333333333334,
+        "recall": 0.7142857142857143,
         "recallWilson95": [
-          0.43649717781352987,
-          0.9699466302516935
+          0.35893445183261935,
+          0.9177810759959433
         ],
-        "f1": 0.5882352941176471,
+        "f1": 0.5555555555555556,
         "specificity": 0.5384615384615384,
-        "baseRate": 0.3157894736842105,
-        "lift": 1.4393939393939394
+        "baseRate": 0.35,
+        "lift": 1.2987012987012987
       }
     },
     "VOX": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.7935030110503444,
-          "rmse": 1.096301163792551,
-          "r2": 0.1574575172274265
+          "mae": 0.7917196160813812,
+          "rmse": 1.0818956199515426,
+          "r2": 0.13929358303510564
         },
         "atrBaseline": {
-          "mae": 0.9292704354664081,
-          "rmse": 1.1842176033162948,
-          "r2": 0.01690591526105456
+          "mae": 0.8957465481644213,
+          "rmse": 1.1556822436158714,
+          "r2": 0.01788759410067542
         },
         "improvement": {
-          "maePercent": 14.610109095736052,
-          "rmsePercent": 7.424010526236196,
-          "r2Delta": 0.14055160196637195,
-          "mseSkillVsAtr": 0.14296861729535737
+          "maePercent": 11.61343376608192,
+          "rmsePercent": 6.384680916569844,
+          "r2Delta": 0.12140598893443022,
+          "mseSkillVsAtr": 0.12361720329075565
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.47368421052631576,
+        "rows": 20,
+        "coverage50": 0.45,
         "coverage50Wilson95": [
-          0.2732980516117956,
-          0.6829219075488682
+          0.2581978582556243,
+          0.6579146575496577
         ],
-        "targetGap50PercentagePoints": -2.631578947368424,
-        "coverage80": 0.7368421052631579,
+        "targetGap50PercentagePoints": -4.999999999999999,
+        "coverage80": 0.75,
         "coverage80Wilson95": [
-          0.5120844910218489,
-          0.8819358765321748
+          0.531299122381256,
+          0.8881382985923343
         ],
-        "targetGap80PercentagePoints": -6.3157894736842195
+        "targetGap80PercentagePoints": -5.000000000000004
       },
       "weather": {
         "quiet": {
@@ -1449,10 +1449,10 @@
         },
         "strong": {
           "label": "강풍",
-          "rows": 5,
-          "actualMeanTrueRangePercent": 2.1887086,
-          "actualHighRangeEventRate": 0.2,
-          "exactGradeHitRate": 0.4
+          "rows": 6,
+          "actualMeanTrueRangePercent": 2.2525855,
+          "actualHighRangeEventRate": 0.3333333333333333,
+          "exactGradeHitRate": 0.3333333333333333
         },
         "storm": {
           "label": "폭풍",
@@ -1463,66 +1463,66 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 5,
           "falsePositive": 3,
-          "falseNegative": 1,
+          "falseNegative": 2,
           "trueNegative": 10
         },
         "alerts": 8,
-        "actualEvents": 6,
+        "actualEvents": 7,
         "precision": 0.625,
         "precisionWilson95": [
           0.30574239460262737,
           0.8631557141764026
         ],
-        "recall": 0.8333333333333334,
+        "recall": 0.7142857142857143,
         "recallWilson95": [
-          0.43649717781352987,
-          0.9699466302516935
+          0.35893445183261935,
+          0.9177810759959433
         ],
-        "f1": 0.7142857142857143,
+        "f1": 0.6666666666666666,
         "specificity": 0.7692307692307693,
-        "baseRate": 0.3157894736842105,
-        "lift": 1.9791666666666667
+        "baseRate": 0.35,
+        "lift": 1.7857142857142858
       }
     },
     "XLB": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.5242841877916736,
-          "rmse": 0.7189109716708363,
-          "r2": 0.3333629528560864
+          "mae": 0.5349430090416261,
+          "rmse": 0.7198498063486258,
+          "r2": 0.29937232073000186
         },
         "atrBaseline": {
-          "mae": 0.6465296803635955,
-          "rmse": 0.7861316211828541,
-          "r2": 0.20286890077863629
+          "mae": 0.6310516377616578,
+          "rmse": 0.7699221902864821,
+          "r2": 0.19851171279259439
         },
         "improvement": {
-          "maePercent": 18.9079475057005,
-          "rmsePercent": 8.550813591606216,
-          "r2Delta": 0.13049405207745013,
-          "mseSkillVsAtr": 0.16370463052428452
+          "maePercent": 15.229915108204043,
+          "rmsePercent": 6.5035642003284435,
+          "r2Delta": 0.10086060793740748,
+          "mseSkillVsAtr": 0.12584164927578945
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.631578947368421,
+        "rows": 20,
+        "coverage50": 0.6,
         "coverage50Wilson95": [
-          0.41039533164803066,
-          0.8085048725486492
+          0.3865815007622531,
+          0.781193467627183
         ],
-        "targetGap50PercentagePoints": 13.157894736842103,
-        "coverage80": 0.8421052631578947,
+        "targetGap50PercentagePoints": 9.999999999999998,
+        "coverage80": 0.85,
         "coverage80Wilson95": [
-          0.6243452472967093,
-          0.9447952836146585
+          0.6395811352592431,
+          0.9476312541037835
         ],
-        "targetGap80PercentagePoints": 4.210526315789465
+        "targetGap80PercentagePoints": 4.999999999999993
       },
       "weather": {
         "quiet": {
@@ -1534,10 +1534,10 @@
         },
         "normal": {
           "label": "보통",
-          "rows": 3,
-          "actualMeanTrueRangePercent": 1.4439313333333335,
+          "rows": 4,
+          "actualMeanTrueRangePercent": 1.629631,
           "actualHighRangeEventRate": 0.0,
-          "exactGradeHitRate": 1.0
+          "exactGradeHitRate": 0.75
         },
         "strong": {
           "label": "강풍",
@@ -1555,13 +1555,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 3,
           "falsePositive": 5,
           "falseNegative": 1,
-          "trueNegative": 10
+          "trueNegative": 11
         },
         "alerts": 8,
         "actualEvents": 4,
@@ -1576,45 +1576,45 @@
           0.9544127391902995
         ],
         "f1": 0.5,
-        "specificity": 0.6666666666666666,
-        "baseRate": 0.21052631578947367,
-        "lift": 1.78125
+        "specificity": 0.6875,
+        "baseRate": 0.2,
+        "lift": 1.875
       }
     },
     "XLC": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.6661266451640437,
-          "rmse": 0.9597842448371771,
-          "r2": 0.1216238615002343
+          "mae": 0.6681935421832221,
+          "rmse": 0.9487633075725417,
+          "r2": 0.10205277158458981
         },
         "atrBaseline": {
-          "mae": 0.7547370041215475,
-          "rmse": 0.9953373007001322,
-          "r2": 0.05534363357207228
+          "mae": 0.7298648495582022,
+          "rmse": 0.9718392526217371,
+          "r2": 0.05784159702900571
         },
         "improvement": {
-          "maePercent": 11.740561079370826,
-          "rmsePercent": 3.5719605643179104,
-          "r2Delta": 0.06628022792816202,
-          "mseSkillVsAtr": 0.0701633210590541
+          "maePercent": 8.449688652948637,
+          "rmsePercent": 2.3744611042354262,
+          "r2Delta": 0.0442111745555841,
+          "mseSkillVsAtr": 0.04692541553115592
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.47368421052631576,
+        "rows": 20,
+        "coverage50": 0.45,
         "coverage50Wilson95": [
-          0.2732980516117956,
-          0.6829219075488682
+          0.2581978582556243,
+          0.6579146575496577
         ],
-        "targetGap50PercentagePoints": -2.631578947368424,
-        "coverage80": 0.8947368421052632,
+        "targetGap50PercentagePoints": -4.999999999999999,
+        "coverage80": 0.9,
         "coverage80Wilson95": [
-          0.6860591728889099,
-          0.9706414397011299
+          0.6989663547715128,
+          0.9721335187862319
         ],
-        "targetGap80PercentagePoints": 9.473684210526311
+        "targetGap80PercentagePoints": 9.999999999999998
       },
       "weather": {
         "quiet": {
@@ -1640,73 +1640,73 @@
         },
         "storm": {
           "label": "폭풍",
-          "rows": 9,
-          "actualMeanTrueRangePercent": 2.719768,
-          "actualHighRangeEventRate": 0.5555555555555556,
-          "exactGradeHitRate": 0.5
+          "rows": 10,
+          "actualMeanTrueRangePercent": 2.7097556000000003,
+          "actualHighRangeEventRate": 0.6,
+          "exactGradeHitRate": 0.5555555555555556
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
-          "truePositive": 5,
+          "truePositive": 6,
           "falsePositive": 4,
           "falseNegative": 1,
           "trueNegative": 9
         },
-        "alerts": 9,
-        "actualEvents": 6,
-        "precision": 0.5555555555555556,
+        "alerts": 10,
+        "actualEvents": 7,
+        "precision": 0.6,
         "precisionWilson95": [
-          0.26665129349549305,
-          0.8112214789023355
+          0.31267376973365824,
+          0.8318196702937638
         ],
-        "recall": 0.8333333333333334,
+        "recall": 0.8571428571428571,
         "recallWilson95": [
-          0.43649717781352987,
-          0.9699466302516935
+          0.4868721707256811,
+          0.9743203756552565
         ],
-        "f1": 0.6666666666666667,
+        "f1": 0.7058823529411764,
         "specificity": 0.6923076923076923,
-        "baseRate": 0.3157894736842105,
-        "lift": 1.7592592592592595
+        "baseRate": 0.35,
+        "lift": 1.7142857142857144
       }
     },
     "XLE": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.5888094381044446,
-          "rmse": 0.6980193274475395,
-          "r2": -0.4226841951872089
+          "mae": 0.5747011602780764,
+          "rmse": 0.6837916026986822,
+          "r2": -0.41914101415703797
         },
         "atrBaseline": {
-          "mae": 0.5633827163428244,
-          "rmse": 0.6241696111532857,
-          "r2": -0.13757188981546653
+          "mae": 0.536064378691219,
+          "rmse": 0.6083771819054782,
+          "r2": -0.12337268315023753
         },
         "improvement": {
-          "maePercent": -4.513223608753337,
-          "rmsePercent": -11.83167443185847,
-          "r2Delta": -0.28511230537174237,
-          "mseSkillVsAtr": -0.25063234062331885
+          "maePercent": -7.207489085767571,
+          "rmsePercent": -12.395997587713763,
+          "r2Delta": -0.29576833100680044,
+          "mseSkillVsAtr": -0.26328602737373585
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.42105263157894735,
+        "rows": 20,
+        "coverage50": 0.45,
         "coverage50Wilson95": [
-          0.23141891282454238,
-          0.6372409646574496
+          0.2581978582556243,
+          0.6579146575496577
         ],
-        "targetGap50PercentagePoints": -7.8947368421052655,
-        "coverage80": 0.9473684210526315,
+        "targetGap50PercentagePoints": -4.999999999999999,
+        "coverage80": 0.95,
         "coverage80Wilson95": [
-          0.753612688331012,
-          0.9906480059376995
+          0.763868806553258,
+          0.9911185511992047
         ],
-        "targetGap80PercentagePoints": 14.736842105263149
+        "targetGap80PercentagePoints": 14.999999999999991
       },
       "weather": {
         "quiet": {
@@ -1718,10 +1718,10 @@
         },
         "normal": {
           "label": "보통",
-          "rows": 6,
-          "actualMeanTrueRangePercent": 2.1227343333333333,
+          "rows": 7,
+          "actualMeanTrueRangePercent": 2.0897135714285713,
           "actualHighRangeEventRate": 0.0,
-          "exactGradeHitRate": 0.6666666666666666
+          "exactGradeHitRate": 0.7142857142857143
         },
         "strong": {
           "label": "강풍",
@@ -1739,13 +1739,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 0,
           "falsePositive": 6,
           "falseNegative": 1,
-          "trueNegative": 12
+          "trueNegative": 13
         },
         "alerts": 6,
         "actualEvents": 1,
@@ -1760,45 +1760,45 @@
           0.7934506856227626
         ],
         "f1": null,
-        "specificity": 0.6666666666666666,
-        "baseRate": 0.05263157894736842,
+        "specificity": 0.6842105263157895,
+        "baseRate": 0.05,
         "lift": 0.0
       }
     },
     "XLF": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.32438270133127045,
-          "rmse": 0.41910866763306587,
-          "r2": 0.5915644788895702
+          "mae": 0.31557643423631143,
+          "rmse": 0.40983958294946854,
+          "r2": 0.5911953429676451
         },
         "atrBaseline": {
-          "mae": 0.4122991223139492,
-          "rmse": 0.49868050302438044,
-          "r2": 0.4217508572350749
+          "mae": 0.411014544696991,
+          "rmse": 0.49368147884026103,
+          "r2": 0.40682655367746823
         },
         "improvement": {
-          "maePercent": 21.32345576902149,
-          "rmsePercent": 15.956476122232578,
-          "r2Delta": 0.16981362165449532,
-          "mseSkillVsAtr": 0.2936686094207137
+          "maePercent": 23.22012972339912,
+          "rmsePercent": 16.98299399194616,
+          "r2Delta": 0.18436878929017686,
+          "mseSkillVsAtr": 0.31081767134587523
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.631578947368421,
+        "rows": 20,
+        "coverage50": 0.65,
         "coverage50Wilson95": [
-          0.41039533164803066,
-          0.8085048725486492
+          0.43285427668523624,
+          0.818808175898918
         ],
-        "targetGap50PercentagePoints": 13.157894736842103,
-        "coverage80": 0.8947368421052632,
+        "targetGap50PercentagePoints": 15.000000000000002,
+        "coverage80": 0.9,
         "coverage80Wilson95": [
-          0.6860591728889099,
-          0.9706414397011299
+          0.6989663547715128,
+          0.9721335187862319
         ],
-        "targetGap80PercentagePoints": 9.473684210526311
+        "targetGap80PercentagePoints": 9.999999999999998
       },
       "weather": {
         "quiet": {
@@ -1817,10 +1817,10 @@
         },
         "strong": {
           "label": "강풍",
-          "rows": 5,
-          "actualMeanTrueRangePercent": 1.6772873999999998,
-          "actualHighRangeEventRate": 0.2,
-          "exactGradeHitRate": 0.2
+          "rows": 6,
+          "actualMeanTrueRangePercent": 1.6103161666666665,
+          "actualHighRangeEventRate": 0.16666666666666666,
+          "exactGradeHitRate": 0.16666666666666666
         },
         "storm": {
           "label": "폭풍",
@@ -1831,13 +1831,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 3,
           "falsePositive": 2,
           "falseNegative": 1,
-          "trueNegative": 13
+          "trueNegative": 14
         },
         "alerts": 5,
         "actualEvents": 4,
@@ -1852,45 +1852,45 @@
           0.9544127391902995
         ],
         "f1": 0.6666666666666665,
-        "specificity": 0.8666666666666667,
-        "baseRate": 0.21052631578947367,
-        "lift": 2.85
+        "specificity": 0.875,
+        "baseRate": 0.2,
+        "lift": 2.9999999999999996
       }
     },
     "XLI": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.5597149358087363,
-          "rmse": 0.7577844980679411,
-          "r2": 0.4376635934870755
+          "mae": 0.5769194741259434,
+          "rmse": 0.7657471616654417,
+          "r2": 0.40281014821687067
         },
         "atrBaseline": {
-          "mae": 0.748271359617442,
-          "rmse": 0.9288112612233809,
-          "r2": 0.15518870343247915
+          "mae": 0.7351321435474292,
+          "rmse": 0.91177887902739,
+          "r2": 0.1533173058464793
         },
         "improvement": {
-          "maePercent": 25.198936373177,
-          "rmsePercent": 18.413510935491068,
-          "r2Delta": 0.28247489005459636,
-          "mseSkillVsAtr": 0.3343644802126764
+          "maePercent": 21.521663936230574,
+          "rmsePercent": 16.01613293759588,
+          "r2Delta": 0.24949284237039138,
+          "mseSkillVsAtr": 0.2946710073244432
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.47368421052631576,
+        "rows": 20,
+        "coverage50": 0.45,
         "coverage50Wilson95": [
-          0.2732980516117956,
-          0.6829219075488682
+          0.2581978582556243,
+          0.6579146575496577
         ],
-        "targetGap50PercentagePoints": -2.631578947368424,
-        "coverage80": 0.8947368421052632,
+        "targetGap50PercentagePoints": -4.999999999999999,
+        "coverage80": 0.9,
         "coverage80Wilson95": [
-          0.6860591728889099,
-          0.9706414397011299
+          0.6989663547715128,
+          0.9721335187862319
         ],
-        "targetGap80PercentagePoints": 9.473684210526311
+        "targetGap80PercentagePoints": 9.999999999999998
       },
       "weather": {
         "quiet": {
@@ -1902,10 +1902,10 @@
         },
         "normal": {
           "label": "보통",
-          "rows": 6,
-          "actualMeanTrueRangePercent": 1.3552735,
+          "rows": 7,
+          "actualMeanTrueRangePercent": 1.5140962857142857,
           "actualHighRangeEventRate": 0.0,
-          "exactGradeHitRate": 1.0
+          "exactGradeHitRate": 0.8333333333333334
         },
         "strong": {
           "label": "강풍",
@@ -1923,13 +1923,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 4,
           "falsePositive": 5,
           "falseNegative": 0,
-          "trueNegative": 10
+          "trueNegative": 11
         },
         "alerts": 9,
         "actualEvents": 4,
@@ -1944,45 +1944,45 @@
           1.0
         ],
         "f1": 0.6153846153846153,
-        "specificity": 0.6666666666666666,
-        "baseRate": 0.21052631578947367,
-        "lift": 2.111111111111111
+        "specificity": 0.6875,
+        "baseRate": 0.2,
+        "lift": 2.222222222222222
       }
     },
     "XLK": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 1.185812023351005,
-          "rmse": 1.7687712168117398,
-          "r2": 0.41917675726348314
+          "mae": 1.1644936519971025,
+          "rmse": 1.7323284449812075,
+          "r2": 0.41650389295317825
         },
         "atrBaseline": {
-          "mae": 1.4081483317153471,
-          "rmse": 2.107997858705763,
-          "r2": 0.17502461003175795
+          "mae": 1.390523176142352,
+          "rmse": 2.06813722108691,
+          "r2": 0.1683584265968695
         },
         "improvement": {
-          "maePercent": 15.789267604606783,
-          "rmsePercent": 16.092361787421197,
-          "r2Delta": 0.24415214723172518,
-          "mseSkillVsAtr": 0.2959508249586986
+          "maePercent": 16.25499869569309,
+          "rmsePercent": 16.23725798664452,
+          "r2Delta": 0.24814546635630874,
+          "mseSkillVsAtr": 0.29838030504040525
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.47368421052631576,
+        "rows": 20,
+        "coverage50": 0.45,
         "coverage50Wilson95": [
-          0.2732980516117956,
-          0.6829219075488682
+          0.2581978582556243,
+          0.6579146575496577
         ],
-        "targetGap50PercentagePoints": -2.631578947368424,
-        "coverage80": 0.6842105263157895,
+        "targetGap50PercentagePoints": -4.999999999999999,
+        "coverage80": 0.7,
         "coverage80Wilson95": [
-          0.46010407675327475,
-          0.8463562091220773
+          0.4810271816464765,
+          0.8545227551323956
         ],
-        "targetGap80PercentagePoints": -11.578947368421055
+        "targetGap80PercentagePoints": -10.000000000000009
       },
       "weather": {
         "quiet": {
@@ -2008,73 +2008,73 @@
         },
         "storm": {
           "label": "폭풍",
-          "rows": 15,
-          "actualMeanTrueRangePercent": 4.105199533333333,
-          "actualHighRangeEventRate": 0.4,
-          "exactGradeHitRate": 0.42857142857142855
+          "rows": 16,
+          "actualMeanTrueRangePercent": 4.030905,
+          "actualHighRangeEventRate": 0.375,
+          "exactGradeHitRate": 0.4
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 6,
-          "falsePositive": 9,
+          "falsePositive": 10,
           "falseNegative": 0,
           "trueNegative": 4
         },
-        "alerts": 15,
+        "alerts": 16,
         "actualEvents": 6,
-        "precision": 0.4,
+        "precision": 0.375,
         "precisionWilson95": [
-          0.1982449614134158,
-          0.6425316987937539
+          0.18481232558863633,
+          0.6135895945449727
         ],
         "recall": 1.0,
         "recallWilson95": [
           0.6096657120978346,
           1.0
         ],
-        "f1": 0.5714285714285715,
-        "specificity": 0.3076923076923077,
-        "baseRate": 0.3157894736842105,
-        "lift": 1.2666666666666668
+        "f1": 0.5454545454545454,
+        "specificity": 0.2857142857142857,
+        "baseRate": 0.3,
+        "lift": 1.25
       }
     },
     "XLP": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.36128066330650027,
-          "rmse": 0.45134965759620604,
-          "r2": 0.22461655172622974
+          "mae": 0.35868923896931165,
+          "rmse": 0.44532990043401793,
+          "r2": 0.2071335643569857
         },
         "atrBaseline": {
-          "mae": 0.4233611861421328,
-          "rmse": 0.46717665382871154,
-          "r2": 0.1692840391095578
+          "mae": 0.4024573142140759,
+          "rmse": 0.45534900953871327,
+          "r2": 0.17105614857278817
         },
         "improvement": {
-          "maePercent": 14.663725647912978,
-          "rmsePercent": 3.387796907828447,
-          "r2Delta": 0.055332512616671936,
-          "mseSkillVsAtr": 0.06660822136769962
+          "maePercent": 10.875209295235475,
+          "rmsePercent": 2.2003142413431602,
+          "r2Delta": 0.03607741578419754,
+          "mseSkillVsAtr": 0.04352214655079745
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.7368421052631579,
+        "rows": 20,
+        "coverage50": 0.75,
         "coverage50Wilson95": [
-          0.5120844910218489,
-          0.8819358765321748
+          0.531299122381256,
+          0.8881382985923343
         ],
-        "targetGap50PercentagePoints": 23.684210526315784,
-        "coverage80": 0.7894736842105263,
+        "targetGap50PercentagePoints": 25.0,
+        "coverage80": 0.8,
         "coverage80Wilson95": [
-          0.5666572155618583,
-          0.9149232336708375
+          0.5839825677481064,
+          0.919342337420202
         ],
-        "targetGap80PercentagePoints": -1.0526315789473717
+        "targetGap80PercentagePoints": 0.0
       },
       "weather": {
         "quiet": {
@@ -2086,10 +2086,10 @@
         },
         "normal": {
           "label": "보통",
-          "rows": 7,
-          "actualMeanTrueRangePercent": 1.179807,
+          "rows": 8,
+          "actualMeanTrueRangePercent": 1.213178125,
           "actualHighRangeEventRate": 0.0,
-          "exactGradeHitRate": 0.5714285714285714
+          "exactGradeHitRate": 0.625
         },
         "strong": {
           "label": "강풍",
@@ -2107,13 +2107,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 2,
           "falsePositive": 4,
           "falseNegative": 0,
-          "trueNegative": 13
+          "trueNegative": 14
         },
         "alerts": 6,
         "actualEvents": 2,
@@ -2128,53 +2128,53 @@
           1.0
         ],
         "f1": 0.5,
-        "specificity": 0.7647058823529411,
-        "baseRate": 0.10526315789473684,
-        "lift": 3.1666666666666665
+        "specificity": 0.7777777777777778,
+        "baseRate": 0.1,
+        "lift": 3.333333333333333
       }
     },
     "XLRE": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.325569847141348,
-          "rmse": 0.3990534210186405,
-          "r2": 0.2662217540002856
+          "mae": 0.33072225091456675,
+          "rmse": 0.40058347115712173,
+          "r2": 0.22225775097455125
         },
         "atrBaseline": {
-          "mae": 0.3179147376512938,
-          "rmse": 0.40898584686000894,
-          "r2": 0.22923974045563522
+          "mae": 0.30843308951329623,
+          "rmse": 0.39966080927915915,
+          "r2": 0.22583636447891853
         },
         "improvement": {
-          "maePercent": -2.407912746231587,
-          "rmsePercent": 2.4285500140468663,
-          "r2Delta": 0.03698201354465036,
-          "mseSkillVsAtr": 0.04798121476386463
+          "maePercent": -7.226579170361569,
+          "rmsePercent": -0.23086123446197412,
+          "r2Delta": -0.0035786135043672784,
+          "mseSkillVsAtr": -0.004622554380196986
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.47368421052631576,
+        "rows": 20,
+        "coverage50": 0.45,
         "coverage50Wilson95": [
-          0.2732980516117956,
-          0.6829219075488682
+          0.2581978582556243,
+          0.6579146575496577
         ],
-        "targetGap50PercentagePoints": -2.631578947368424,
-        "coverage80": 0.8947368421052632,
+        "targetGap50PercentagePoints": -4.999999999999999,
+        "coverage80": 0.9,
         "coverage80Wilson95": [
-          0.6860591728889099,
-          0.9706414397011299
+          0.6989663547715128,
+          0.9721335187862319
         ],
-        "targetGap80PercentagePoints": 9.473684210526311
+        "targetGap80PercentagePoints": 9.999999999999998
       },
       "weather": {
         "quiet": {
           "label": "고요",
-          "rows": 2,
-          "actualMeanTrueRangePercent": 0.9510045,
+          "rows": 3,
+          "actualMeanTrueRangePercent": 1.1261873333333334,
           "actualHighRangeEventRate": 0.0,
-          "exactGradeHitRate": 0.5
+          "exactGradeHitRate": 0.3333333333333333
         },
         "normal": {
           "label": "보통",
@@ -2199,13 +2199,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 2,
           "falsePositive": 4,
           "falseNegative": 1,
-          "trueNegative": 12
+          "trueNegative": 13
         },
         "alerts": 6,
         "actualEvents": 3,
@@ -2220,53 +2220,53 @@
           0.9385080552796037
         ],
         "f1": 0.4444444444444444,
-        "specificity": 0.75,
-        "baseRate": 0.15789473684210525,
-        "lift": 2.111111111111111
+        "specificity": 0.7647058823529411,
+        "baseRate": 0.15,
+        "lift": 2.2222222222222223
       }
     },
     "XLU": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.2994622059906079,
-          "rmse": 0.37011912813844244,
-          "r2": 0.02431828388555024
+          "mae": 0.2869232802984795,
+          "rmse": 0.3609117144916759,
+          "r2": 0.032550554350516125
         },
         "atrBaseline": {
-          "mae": 0.33735221786786834,
-          "rmse": 0.4036329140451452,
-          "r2": -0.16037470301792434
+          "mae": 0.3227572608115481,
+          "rmse": 0.3935439644370246,
+          "r2": -0.15030454387188596
         },
         "improvement": {
-          "maePercent": 11.231588194893954,
-          "rmsePercent": 8.30303593699356,
-          "r2Delta": 0.18469298690347458,
-          "mseSkillVsAtr": 0.15916667816277053
+          "maePercent": 11.102455270244521,
+          "rmsePercent": 8.291894399150554,
+          "r2Delta": 0.1828550982224021,
+          "mseSkillVsAtr": 0.15896233671034476
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.631578947368421,
+        "rows": 20,
+        "coverage50": 0.65,
         "coverage50Wilson95": [
-          0.41039533164803066,
-          0.8085048725486492
+          0.43285427668523624,
+          0.818808175898918
         ],
-        "targetGap50PercentagePoints": 13.157894736842103,
-        "coverage80": 0.9473684210526315,
+        "targetGap50PercentagePoints": 15.000000000000002,
+        "coverage80": 0.95,
         "coverage80Wilson95": [
-          0.753612688331012,
-          0.9906480059376995
+          0.763868806553258,
+          0.9911185511992047
         ],
-        "targetGap80PercentagePoints": 14.736842105263149
+        "targetGap80PercentagePoints": 14.999999999999991
       },
       "weather": {
         "quiet": {
           "label": "고요",
-          "rows": 7,
-          "actualMeanTrueRangePercent": 1.2683084285714286,
+          "rows": 8,
+          "actualMeanTrueRangePercent": 1.258947625,
           "actualHighRangeEventRate": 0.0,
-          "exactGradeHitRate": 0.2857142857142857
+          "exactGradeHitRate": 0.25
         },
         "normal": {
           "label": "보통",
@@ -2291,13 +2291,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 0,
           "falsePositive": 1,
           "falseNegative": 0,
-          "trueNegative": 18
+          "trueNegative": 19
         },
         "alerts": 1,
         "actualEvents": 0,
@@ -2312,45 +2312,45 @@
           null
         ],
         "f1": null,
-        "specificity": 0.9473684210526315,
+        "specificity": 0.95,
         "baseRate": 0.0,
         "lift": null
       }
     },
     "XLV": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.38625155673465006,
-          "rmse": 0.511857051314323,
-          "r2": 0.3772824366587253
+          "mae": 0.3825057717865377,
+          "rmse": 0.5037303442794843,
+          "r2": 0.3929863181387854
         },
         "atrBaseline": {
-          "mae": 0.4741539926250684,
-          "rmse": 0.555045795846673,
-          "r2": 0.26776350778922997
+          "mae": 0.4891444905084061,
+          "rmse": 0.5679991668394236,
+          "r2": 0.22821265879563601
         },
         "improvement": {
-          "maePercent": 18.538794834092258,
-          "rmsePercent": 7.781113712692735,
-          "r2Delta": 0.10951892886949532,
-          "mseSkillVsAtr": 0.14956770119286922
+          "maePercent": 21.80106712661333,
+          "rmsePercent": 11.314950146416063,
+          "r2Delta": 0.16477365934314936,
+          "mseSkillVsAtr": 0.2134961932467332
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.631578947368421,
+        "rows": 20,
+        "coverage50": 0.6,
         "coverage50Wilson95": [
-          0.41039533164803066,
-          0.8085048725486492
+          0.3865815007622531,
+          0.781193467627183
         ],
-        "targetGap50PercentagePoints": 13.157894736842103,
-        "coverage80": 0.8421052631578947,
+        "targetGap50PercentagePoints": 9.999999999999998,
+        "coverage80": 0.85,
         "coverage80Wilson95": [
-          0.6243452472967093,
-          0.9447952836146585
+          0.6395811352592431,
+          0.9476312541037835
         ],
-        "targetGap80PercentagePoints": 4.210526315789465
+        "targetGap80PercentagePoints": 4.999999999999993
       },
       "weather": {
         "quiet": {
@@ -2362,10 +2362,10 @@
         },
         "normal": {
           "label": "보통",
-          "rows": 4,
-          "actualMeanTrueRangePercent": 1.08691075,
+          "rows": 5,
+          "actualMeanTrueRangePercent": 1.0820633999999998,
           "actualHighRangeEventRate": 0.0,
-          "exactGradeHitRate": 0.75
+          "exactGradeHitRate": 0.6
         },
         "strong": {
           "label": "강풍",
@@ -2383,13 +2383,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 4,
           "falsePositive": 7,
           "falseNegative": 0,
-          "trueNegative": 8
+          "trueNegative": 9
         },
         "alerts": 11,
         "actualEvents": 4,
@@ -2404,45 +2404,45 @@
           1.0
         ],
         "f1": 0.5333333333333333,
-        "specificity": 0.5333333333333333,
-        "baseRate": 0.21052631578947367,
-        "lift": 1.7272727272727275
+        "specificity": 0.5625,
+        "baseRate": 0.2,
+        "lift": 1.8181818181818181
       }
     },
     "XLY": {
       "comparison": {
-        "rows": 19,
+        "rows": 20,
         "candidate": {
-          "mae": 0.6525903447210559,
-          "rmse": 0.8854325884463983,
-          "r2": 0.3729738123003068
+          "mae": 0.6510827238114479,
+          "rmse": 0.874164042882012,
+          "r2": 0.35747660092464617
         },
         "atrBaseline": {
-          "mae": 0.722494027594735,
-          "rmse": 0.964850706993361,
-          "r2": 0.2554482068256154
+          "mae": 0.6929492461365994,
+          "rmse": 0.9408804118323447,
+          "r2": 0.25565902829604614
         },
         "improvement": {
-          "maePercent": 9.675330203959806,
-          "rmsePercent": 8.231130264125841,
-          "r2Delta": 0.11752560547469137,
-          "mseSkillVsAtr": 0.15784745474001605
+          "maePercent": 6.04178770069668,
+          "rmsePercent": 7.090844714303703,
+          "r2Delta": 0.10181757262860003,
+          "mseSkillVsAtr": 0.13678888640983722
         }
       },
       "coverage": {
-        "rows": 19,
-        "coverage50": 0.5263157894736842,
+        "rows": 20,
+        "coverage50": 0.5,
         "coverage50Wilson95": [
-          0.3170780924511316,
-          0.7267019483882042
+          0.2992980081982123,
+          0.7007019918017877
         ],
-        "targetGap50PercentagePoints": 2.631578947368418,
-        "coverage80": 0.8421052631578947,
+        "targetGap50PercentagePoints": 0.0,
+        "coverage80": 0.85,
         "coverage80Wilson95": [
-          0.6243452472967093,
-          0.9447952836146585
+          0.6395811352592431,
+          0.9476312541037835
         ],
-        "targetGap80PercentagePoints": 4.210526315789465
+        "targetGap80PercentagePoints": 4.999999999999993
       },
       "weather": {
         "quiet": {
@@ -2454,10 +2454,10 @@
         },
         "normal": {
           "label": "보통",
-          "rows": 9,
-          "actualMeanTrueRangePercent": 1.5219388888888887,
-          "actualHighRangeEventRate": 0.1111111111111111,
-          "exactGradeHitRate": 0.4444444444444444
+          "rows": 10,
+          "actualMeanTrueRangePercent": 1.5981732999999998,
+          "actualHighRangeEventRate": 0.1,
+          "exactGradeHitRate": 0.4
         },
         "strong": {
           "label": "강풍",
@@ -2475,13 +2475,13 @@
         }
       },
       "storm": {
-        "rows": 19,
+        "rows": 20,
         "definition": "forecast percentile >= 90; actual True Range above its strictly-prior 252-observation 90th percentile",
         "confusionMatrix": {
           "truePositive": 2,
           "falsePositive": 3,
           "falseNegative": 3,
-          "trueNegative": 11
+          "trueNegative": 12
         },
         "alerts": 5,
         "actualEvents": 5,
@@ -2496,9 +2496,9 @@
           0.769275718723987
         ],
         "f1": 0.4000000000000001,
-        "specificity": 0.7857142857142857,
-        "baseRate": 0.2631578947368421,
-        "lift": 1.5200000000000002
+        "specificity": 0.8,
+        "baseRate": 0.25,
+        "lift": 1.6
       }
     }
   },
@@ -10616,6 +10616,38 @@
       "settledAt": "2026-12-06T07:52:19.623498+00:00"
     },
     {
+      "asset": "EEM",
+      "date": "2026-12-04",
+      "actual": 2.300018,
+      "prediction": 2.6264052618484146,
+      "atrBaseline": 2.904894404314349,
+      "lastRangeBaseline": 2.758048,
+      "covered50": true,
+      "covered80": true,
+      "predictedGrade": "storm",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.3263872618484145,
+      "atrAbsoluteError": 0.6048764043143491,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "EFA",
+      "date": "2026-12-04",
+      "actual": 0.433236,
+      "prediction": 1.24555332778273,
+      "atrBaseline": 1.3562947442432194,
+      "lastRangeBaseline": 0.823445,
+      "covered50": false,
+      "covered80": false,
+      "predictedGrade": "normal",
+      "actualGrade": "quiet",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.81231732778273,
+      "atrAbsoluteError": 0.9230587442432194,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
       "asset": "ETHUSDT",
       "date": "2026-12-04",
       "actual": 12.751126,
@@ -10630,6 +10662,358 @@
       "absoluteError": 3.508236989143775,
       "atrAbsoluteError": 5.601161115654986,
       "settledAt": "2026-12-06T07:52:19.623498+00:00"
+    },
+    {
+      "asset": "IWD",
+      "date": "2026-12-04",
+      "actual": 1.158315,
+      "prediction": 1.270136755686802,
+      "atrBaseline": 1.3895395562214026,
+      "lastRangeBaseline": 0.98138,
+      "covered50": true,
+      "covered80": true,
+      "predictedGrade": "strong",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.11182175568680197,
+      "atrAbsoluteError": 0.2312245562214026,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "IWF",
+      "date": "2026-12-04",
+      "actual": 2.226865,
+      "prediction": 3.278098585474539,
+      "atrBaseline": 3.1943290194302265,
+      "lastRangeBaseline": 3.251171,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "storm",
+      "actualGrade": "strong",
+      "actualHighRangeEvent": false,
+      "absoluteError": 1.051233585474539,
+      "atrAbsoluteError": 0.9674640194302264,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "IWM",
+      "date": "2026-12-04",
+      "actual": 1.780266,
+      "prediction": 1.5733707079601569,
+      "atrBaseline": 1.86669289014103,
+      "lastRangeBaseline": 1.084168,
+      "covered50": true,
+      "covered80": true,
+      "predictedGrade": "normal",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.20689529203984303,
+      "atrAbsoluteError": 0.08642689014103011,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "IYR",
+      "date": "2026-12-04",
+      "actual": 1.484082,
+      "prediction": 1.0395991499093102,
+      "atrBaseline": 1.3345256577194076,
+      "lastRangeBaseline": 1.212894,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "normal",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.44448285009068966,
+      "atrAbsoluteError": 0.14955634228059234,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "MTUM",
+      "date": "2026-12-04",
+      "actual": 2.740945,
+      "prediction": 2.7113816934644057,
+      "atrBaseline": 3.2694133440572273,
+      "lastRangeBaseline": 1.958766,
+      "covered50": true,
+      "covered80": true,
+      "predictedGrade": "strong",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.029563306535594247,
+      "atrAbsoluteError": 0.5284683440572273,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "NVDA",
+      "date": "2026-12-04",
+      "actual": 8.839419,
+      "prediction": 8.721324690935509,
+      "atrBaseline": 8.704231707148637,
+      "lastRangeBaseline": 9.337858,
+      "covered50": true,
+      "covered80": true,
+      "predictedGrade": "storm",
+      "actualGrade": "storm",
+      "actualHighRangeEvent": true,
+      "absoluteError": 0.11809430906449059,
+      "atrAbsoluteError": 0.13518729285136288,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "QQQ",
+      "date": "2026-12-04",
+      "actual": 2.006379,
+      "prediction": 2.776740213076369,
+      "atrBaseline": 3.0192265286268167,
+      "lastRangeBaseline": 2.990356,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "storm",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.7703612130763693,
+      "atrAbsoluteError": 1.0128475286268168,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "SPY",
+      "date": "2026-12-04",
+      "actual": 1.258108,
+      "prediction": 1.8404172647048278,
+      "atrBaseline": 1.989368544090354,
+      "lastRangeBaseline": 1.827702,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "storm",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.5823092647048278,
+      "atrAbsoluteError": 0.7312605440903539,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "TSLA",
+      "date": "2026-12-04",
+      "actual": 12.894188,
+      "prediction": 3.2420426613333015,
+      "atrBaseline": 4.345412377761721,
+      "lastRangeBaseline": 3.863359,
+      "covered50": false,
+      "covered80": false,
+      "predictedGrade": "normal",
+      "actualGrade": "storm",
+      "actualHighRangeEvent": true,
+      "absoluteError": 9.652145338666699,
+      "atrAbsoluteError": 8.548775622238278,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "USMV",
+      "date": "2026-12-04",
+      "actual": 1.32457,
+      "prediction": 0.9080883420998782,
+      "atrBaseline": 1.276523754178547,
+      "lastRangeBaseline": 0.774896,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "strong",
+      "actualGrade": "storm",
+      "actualHighRangeEvent": true,
+      "absoluteError": 0.4164816579001218,
+      "atrAbsoluteError": 0.048046245821453004,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "VOX",
+      "date": "2026-12-04",
+      "actual": 2.57197,
+      "prediction": 1.8141348883289183,
+      "atrBaseline": 2.313177310573326,
+      "lastRangeBaseline": 2.647203,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "strong",
+      "actualGrade": "storm",
+      "actualHighRangeEvent": true,
+      "absoluteError": 0.7578351116710815,
+      "atrAbsoluteError": 0.25879268942667366,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "XLB",
+      "date": "2026-12-04",
+      "actual": 2.18673,
+      "prediction": 1.4492693872092757,
+      "atrBaseline": 1.8497611716751565,
+      "lastRangeBaseline": 1.455935,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "normal",
+      "actualGrade": "strong",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.7374606127907242,
+      "atrAbsoluteError": 0.3369688283248433,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "XLC",
+      "date": "2026-12-04",
+      "actual": 2.619644,
+      "prediction": 1.91217941445239,
+      "atrBaseline": 2.36235008714536,
+      "lastRangeBaseline": 2.678821,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "storm",
+      "actualGrade": "storm",
+      "actualHighRangeEvent": true,
+      "absoluteError": 0.70746458554761,
+      "atrAbsoluteError": 0.2572939128546401,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "XLE",
+      "date": "2026-12-04",
+      "actual": 1.891589,
+      "prediction": 1.5849451184229209,
+      "atrBaseline": 1.908604963310716,
+      "lastRangeBaseline": 1.145945,
+      "covered50": true,
+      "covered80": true,
+      "predictedGrade": "normal",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.3066438815770791,
+      "atrAbsoluteError": 0.017015963310716087,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "XLF",
+      "date": "2026-12-04",
+      "actual": 1.27546,
+      "prediction": 1.4237173594320907,
+      "atrBaseline": 1.662067569974785,
+      "lastRangeBaseline": 1.519436,
+      "covered50": true,
+      "covered80": true,
+      "predictedGrade": "strong",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.14825735943209062,
+      "atrAbsoluteError": 0.38660756997478507,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "XLI",
+      "date": "2026-12-04",
+      "actual": 2.467033,
+      "prediction": 1.5632272978471229,
+      "atrBaseline": 1.981545961782814,
+      "lastRangeBaseline": 1.143355,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "normal",
+      "actualGrade": "strong",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.9038057021528769,
+      "atrAbsoluteError": 0.48548703821718586,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "XLK",
+      "date": "2026-12-04",
+      "actual": 2.916487,
+      "prediction": 3.6759315962729584,
+      "atrBaseline": 3.972132220255445,
+      "lastRangeBaseline": 4.153452,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "storm",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.7594445962729583,
+      "atrAbsoluteError": 1.0556452202554452,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "XLP",
+      "date": "2026-12-04",
+      "actual": 1.446776,
+      "prediction": 1.1373238234372718,
+      "atrBaseline": 1.4520597475809953,
+      "lastRangeBaseline": 2.235554,
+      "covered50": true,
+      "covered80": true,
+      "predictedGrade": "normal",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.3094521765627283,
+      "atrAbsoluteError": 0.005283747580995257,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "XLRE",
+      "date": "2026-12-04",
+      "actual": 1.476553,
+      "prediction": 1.0479350773942773,
+      "atrBaseline": 1.3482712251086577,
+      "lastRangeBaseline": 1.264526,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "quiet",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.42861792260572273,
+      "atrAbsoluteError": 0.1282817748913423,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "XLU",
+      "date": "2026-12-04",
+      "actual": 1.193422,
+      "prediction": 1.1447383078519597,
+      "atrBaseline": 1.2388750767414634,
+      "lastRangeBaseline": 1.321389,
+      "covered50": true,
+      "covered80": true,
+      "predictedGrade": "quiet",
+      "actualGrade": "normal",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.04868369214804025,
+      "atrAbsoluteError": 0.04545307674146337,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "XLV",
+      "date": "2026-12-04",
+      "actual": 1.062674,
+      "prediction": 1.3740098577724031,
+      "atrBaseline": 1.8366379502918218,
+      "lastRangeBaseline": 2.016213,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "normal",
+      "actualGrade": "quiet",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.31133585777240325,
+      "atrAbsoluteError": 0.7739639502918219,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "XLY",
+      "date": "2026-12-04",
+      "actual": 2.284283,
+      "prediction": 1.6618450734711039,
+      "atrBaseline": 2.152684601567979,
+      "lastRangeBaseline": 1.647765,
+      "covered50": false,
+      "covered80": true,
+      "predictedGrade": "normal",
+      "actualGrade": "strong",
+      "actualHighRangeEvent": false,
+      "absoluteError": 0.622437926528896,
+      "atrAbsoluteError": 0.13159839843202104,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
     },
     {
       "asset": "BTCUSDT",
@@ -10662,6 +11046,38 @@
       "absoluteError": 1.459954133114321,
       "atrAbsoluteError": 2.5980005995233464,
       "settledAt": "2026-12-07T08:38:35.477242+00:00"
+    },
+    {
+      "asset": "BTCUSDT",
+      "date": "2026-12-06",
+      "actual": 6.176804,
+      "prediction": 6.963017309177828,
+      "atrBaseline": 7.912137804764561,
+      "lastRangeBaseline": 10.098501,
+      "covered50": true,
+      "covered80": true,
+      "predictedGrade": "storm",
+      "actualGrade": "storm",
+      "actualHighRangeEvent": true,
+      "absoluteError": 0.7862133091778283,
+      "atrAbsoluteError": 1.7353338047645614,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
+    },
+    {
+      "asset": "ETHUSDT",
+      "date": "2026-12-06",
+      "actual": 7.044855,
+      "prediction": 6.642659284139835,
+      "atrBaseline": 7.32903029590358,
+      "lastRangeBaseline": 10.234214,
+      "covered50": true,
+      "covered80": true,
+      "predictedGrade": "storm",
+      "actualGrade": "storm",
+      "actualHighRangeEvent": true,
+      "absoluteError": 0.4021957158601648,
+      "atrAbsoluteError": 0.28417529590358015,
+      "settledAt": "2026-12-08T11:02:07.254592+00:00"
     }
   ],
   "warning": "No promotion, tuning, or performance claim before the registered 60/120-settlement checkpoints."
